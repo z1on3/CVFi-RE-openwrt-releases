@@ -10,24 +10,6 @@
       "notes": "CVFi-RE preview 0.5.19",
       "assets": [
         {
-          "board": "asus-rt-ax52",
-          "name": "ASUS RT-AX52",
-          "openwrt": "25.12.0",
-          "file": "CVFi-RE-asus-rt-ax52-25.12.0-preview-0.5.19.bin",
-          "sha256": "fc7c3ba9794e5a2c1093d1be4f1012487e834344267c186d6b8305c8fad1e859",
-          "image": "https://image.alza.cz/products/Asus23_022/Asus23_022-01.jpg",
-          "note": ""
-        },
-        {
-          "board": "comfast-cf-ew71-v2",
-          "name": "Comfast CF-EW71 v2",
-          "openwrt": "25.12.2",
-          "file": "CVFi-RE-comfast-cf-ew71-v2-25.12.2-preview-0.5.19.bin",
-          "sha256": "a2e5cd151586e29a87e157a057c5714897e00e4eca82551aa0d2289f7b32b0ba",
-          "image": "",
-          "note": ""
-        },
-        {
           "board": "airpho-ar-w410",
           "name": "AIRPHO AR-W410",
           "openwrt": "24.10.3",
@@ -44,6 +26,24 @@
           "sha256": "b5b71930d543a322ab853333aaba8c61ddb72a9fe64b06d6f8ae2b5f19212be1",
           "image": "https://dlcdnwebimgs.asus.com/gain/6670e848-ba84-47e0-97d5-fd076ac3a137/w185",
           "note": "⚠ Wi-Fi unsupported on this Broadcom board in OpenWrt — routes over Ethernet only and cannot serve its own hotspot. Use it wired or paired with an external AP node. First flash from stock ASUS uses the .trx (this image is that .trx under a .bin name)."
+        },
+        {
+          "board": "asus-rt-ax52",
+          "name": "ASUS RT-AX52",
+          "openwrt": "25.12.0",
+          "file": "CVFi-RE-asus-rt-ax52-25.12.0-preview-0.5.19.bin",
+          "sha256": "fc7c3ba9794e5a2c1093d1be4f1012487e834344267c186d6b8305c8fad1e859",
+          "image": "https://image.alza.cz/products/Asus23_022/Asus23_022-01.jpg",
+          "note": ""
+        },
+        {
+          "board": "comfast-cf-ew71-v2",
+          "name": "Comfast CF-EW71 v2",
+          "openwrt": "25.12.2",
+          "file": "CVFi-RE-comfast-cf-ew71-v2-25.12.2-preview-0.5.19.bin",
+          "sha256": "a2e5cd151586e29a87e157a057c5714897e00e4eca82551aa0d2289f7b32b0ba",
+          "image": "",
+          "note": ""
         },
         {
           "board": "comfast-cf-ew72-v2",
@@ -73,20 +73,20 @@
           "note": "⚠ Experimental — single-port AP-as-gateway image, not yet boot-tested on hardware. Flash only on a device you can recover, and verify one revision (internet + portal + a client session) first."
         },
         {
-          "board": "eap225-v1",
-          "name": "TP-Link EAP225 v1",
-          "openwrt": "24.10.3",
-          "file": "CVFi-RE-eap225-v1-24.10.3-preview-0.5.19.bin",
-          "sha256": "ef5a09a851a0875c6d0121174405c20713b84347248cc0d5ef4c721a81cda1e7",
-          "image": "",
-          "note": "⚠ Experimental — single-port AP-as-gateway image, not yet boot-tested on hardware. Flash only on a device you can recover, and verify one revision (internet + portal + a client session) first."
-        },
-        {
           "board": "eap225-outdoor-v3",
           "name": "TP-Link EAP225-Outdoor v3",
           "openwrt": "24.10.3",
           "file": "CVFi-RE-eap225-outdoor-v3-24.10.3-preview-0.5.19.bin",
           "sha256": "7296968b45b017f9f0e7383e9fe10ffeb567df03346f6a13e3c030e94a880274",
+          "image": "",
+          "note": "⚠ Experimental — single-port AP-as-gateway image, not yet boot-tested on hardware. Flash only on a device you can recover, and verify one revision (internet + portal + a client session) first."
+        },
+        {
+          "board": "eap225-v1",
+          "name": "TP-Link EAP225 v1",
+          "openwrt": "24.10.3",
+          "file": "CVFi-RE-eap225-v1-24.10.3-preview-0.5.19.bin",
+          "sha256": "ef5a09a851a0875c6d0121174405c20713b84347248cc0d5ef4c721a81cda1e7",
           "image": "",
           "note": "⚠ Experimental — single-port AP-as-gateway image, not yet boot-tested on hardware. Flash only on a device you can recover, and verify one revision (internet + portal + a client session) first."
         },
@@ -221,7 +221,7 @@
           "name": "Orange Pi One",
           "openwrt": "24.10.3",
           "file": "CVFi-RE-orange-pi-one-24.10.3-preview-0.5.19.img.gz",
-          "sha256": "5a4b0dd1aaa85f290b81b87331110a9389f6020c3074ee84bdf780db377a5114",
+          "sha256": "40fca4d6497e98d148a752aaca3ffb6b2648910dc4c065b6bb88175b01e34b5e",
           "image": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Top_view_of_an_Orange_Pi_One_single-board_computer.jpg",
           "note": ""
         },
@@ -230,7 +230,7 @@
           "name": "Orange Pi PC",
           "openwrt": "24.10.3",
           "file": "CVFi-RE-orange-pi-pc-24.10.3-preview-0.5.19.img.gz",
-          "sha256": "58fa3ee52cc8a304c9cb33a6555f99887f6d99da087883f230cceb033c4ae024",
+          "sha256": "3e90be21810cf9af3a5df671ff2a34108ccf50d1be8be492b0c3427555c9e575",
           "image": "",
           "note": ""
         },
@@ -239,8 +239,53 @@
           "name": "Orange Pi Zero 3",
           "openwrt": "24.10.3",
           "file": "CVFi-RE-orange-pi-zero-3-24.10.3-preview-0.5.19.img.gz",
-          "sha256": "4330b4b7918952f6937c70217485340d5a2a64ce8ef6740c07d7595d7f3b152b",
+          "sha256": "2e2139f79181b45d0227fd7c0cae11f126788ee8ab3b891a79686054236904fa",
           "image": "",
+          "note": ""
+        },
+        {
+          "board": "raspberry-pi-3",
+          "name": "Raspberry Pi 3",
+          "openwrt": "24.10.3",
+          "file": "CVFi-RE-raspberry-pi-3-24.10.3-preview-0.5.19.img.gz",
+          "sha256": "42a91a88f04280a18ff068c4cafabeb61c8677c0c76375b601fb052b3c770d26",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/Raspberry_Pi_3_B%2B.jpg",
+          "note": ""
+        },
+        {
+          "board": "raspberry-pi-4",
+          "name": "Raspberry Pi 4",
+          "openwrt": "24.10.3",
+          "file": "CVFi-RE-raspberry-pi-4-24.10.3-preview-0.5.19.img.gz",
+          "sha256": "dc1305b0df5b1152dd4f7c3dac4ff19aaaab32c7125c57a514e632537d5ac7e3",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Raspberry_Pi_4_Model_B_-_Top.jpg",
+          "note": ""
+        },
+        {
+          "board": "raspberry-pi-5",
+          "name": "Raspberry Pi 5",
+          "openwrt": "24.10.3",
+          "file": "CVFi-RE-raspberry-pi-5-24.10.3-preview-0.5.19.img.gz",
+          "sha256": "5c7c4acfd4f512edb57bcbbe16b941622ee39e54105c7a953a99694d8368a5e7",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Raspberry_Pi_5.jpg",
+          "note": ""
+        },
+        {
+          "board": "x86-64",
+          "name": "PC / x86-64 (EFI)",
+          "openwrt": "24.10.3",
+          "file": "CVFi-RE-x86-64-24.10.3-preview-0.5.19-efi.img.gz",
+          "sha256": "f94c4d0ec867a84589c73441dfc93dfe66b8a3da76ae0d3e142d85f22de340ba",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/2/26/Intel_NUC_Mini_PC.jpg",
+          "note": ""
+        },
+        {
+          "board": "x86-64",
+          "name": "PC / x86-64 (BIOS)",
+          "openwrt": "24.10.3",
+          "file": "CVFi-RE-x86-64-24.10.3-preview-0.5.19.img.gz",
+          "sha256": "9e9954f836a76e86b24b4aee615df05b736658d9da19f3ecb49d26fcaba52ef5",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/2/26/Intel_NUC_Mini_PC.jpg",
           "note": ""
         }
       ],
