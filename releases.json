@@ -5991,44 +5991,6 @@
         }
       ],
       "node_assets": []
-    },
-    {
-      "version": "0.2-beta",
-      "tag": "v0.2-beta",
-      "channel": "beta",
-      "disclaimer": "⚠ Beta — flash at your own risk. We're not responsible for any damage to your device.",
-      "date": "2026-08-16",
-      "notes": "JuanFi Reloaded — Beta 0.2",
-      "assets": [
-        {
-          "board": "asus-rt-ax52",
-          "name": "ASUS RT-AX52",
-          "openwrt": "25.12.0",
-          "file": "JuanFi-RE-asus-rt-ax52-25.12.0-beta-0.2.bin",
-          "sha256": "596e01d71734f6a589735bc8aefe1b0b5c8913ea6f0c3c23e5f05e17329e766d",
-          "image": "https://image.alza.cz/products/Asus23_022/Asus23_022-01.jpg",
-          "note": ""
-        },
-        {
-          "board": "comfast-cf-n5-v2",
-          "name": "Comfast CF-N5 v2",
-          "openwrt": "24.10.3",
-          "file": "JuanFi-RE-comfast-cf-n5-v2-24.10.3-beta-0.2.bin",
-          "sha256": "2c1a6148b10418c5b43604bee1aa8fe242449b35135e2b434591e0d7d0958c3c",
-          "image": "https://comfastgroup.com/wp-content/uploads/2024/09/cf-n5-v2.webp",
-          "note": ""
-        },
-        {
-          "board": "ruijie-rg-ew1200g-pro-v1.1",
-          "name": "Ruijie RG-EW1200G PRO v1.1",
-          "openwrt": "24.10.3",
-          "file": "JuanFi-RE-ruijie-rg-ew1200g-pro-v1.1-24.10.3-beta-0.2.bin",
-          "sha256": "c5d6bd5fbdf84ee7d819cc2a9755013096a745ff41590b75df3d84503a882c1e",
-          "image": "https://eo-sgp-cos.ruijie.com/background/other/2023-10-27/7b9d778c2293490a993760bc68f52396.png",
-          "note": ""
-        }
-      ],
-      "node_assets": []
     }
   ],
   "devices": {
