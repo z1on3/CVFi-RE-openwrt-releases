@@ -1,10 +1,120 @@
 ﻿{
   "tag": "stock",
   "boards": {
+    "airpho-ar-w410": {
+      "openwrt": "24.10.3",
+      "file": "CVFi-Stock-airpho-ar-w410-24.10.3-preview-0.5.19.bin",
+      "sha256": "778e3c2af4f727f36279b169ec9799a9cc581feb56ad909a31e0ff648a610e19"
+    },
+    "asus-rt-ac68u": {
+      "openwrt": "24.10.5",
+      "file": "CVFi-Stock-asus-rt-ac68u-24.10.5-preview-0.5.19.bin",
+      "sha256": "24b9a0169968364a252bfc13e5346c409117be6b7aa897974898b48fdafb83d2"
+    },
+    "asus-rt-ax52": {
+      "openwrt": "25.12.0",
+      "file": "CVFi-Stock-asus-rt-ax52-25.12.0-preview-0.5.19.bin",
+      "sha256": "27b6bb130b6fea8f982eec1e85a504216fa08107c36fa58544ee70bfedcfb1c7"
+    },
+    "comfast-cf-ew71-v2": {
+      "openwrt": "25.12.2",
+      "file": "CVFi-Stock-comfast-cf-ew71-v2-25.12.2-preview-0.5.19.bin",
+      "sha256": "7e8a5f993b43fa046e6fc3c482b0e33eaf6eb58ff41723ef0b74fa56a05d16f9"
+    },
+    "comfast-cf-ew72-v2": {
+      "openwrt": "25.12.5",
+      "file": "CVFi-Stock-comfast-cf-ew72-v2-25.12.5-preview-0.5.19.bin",
+      "sha256": "8ee7b7e37958220e4358f62ad3a8a84fac6c50d7c5f54d4cc558de9757665a43"
+    },
+    "comfast-cf-n5-v2": {
+      "openwrt": "24.10.3",
+      "file": "CVFi-Stock-comfast-cf-n5-v2-24.10.3-preview-0.5.19.bin",
+      "sha256": "3c4309ddc0e8b638606f9da9304fbc4657302f1ff2893af5027155591e27cdae"
+    },
+    "eap225-outdoor-v1": {
+      "openwrt": "24.10.3",
+      "file": "CVFi-Stock-eap225-outdoor-v1-24.10.3-preview-0.5.19.bin",
+      "sha256": "c8e29470a1133341caeabcfff3efaa23def9896386c8b36720509657b07d48d0"
+    },
+    "eap225-outdoor-v3": {
+      "openwrt": "24.10.3",
+      "file": "CVFi-Stock-eap225-outdoor-v3-24.10.3-preview-0.5.19.bin",
+      "sha256": "4b599f18b43f2b8c5e171d2ac4eac72f469cfeed009152e170c8e8bb0129a084"
+    },
+    "eap225-v1": {
+      "openwrt": "24.10.3",
+      "file": "CVFi-Stock-eap225-v1-24.10.3-preview-0.5.19.bin",
+      "sha256": "7f845d926a707f4679c10e8a02f25bddb8ce4d011287b812d02ad448cee25daa"
+    },
+    "eap225-v3": {
+      "openwrt": "24.10.3",
+      "file": "CVFi-Stock-eap225-v3-24.10.3-preview-0.5.19.bin",
+      "sha256": "c5c6f7003330a1422c41cdd7cc6fb71f2629d6087d2d36bd53e13a44055be457"
+    },
+    "eap225-v4": {
+      "openwrt": "24.10.3",
+      "file": "CVFi-Stock-eap225-v4-24.10.3-preview-0.5.19.bin",
+      "sha256": "d58b91ad1cc1d4035cf2f8f6b4dd8a0dc723d3d09909fd843cc5621fe7862ecf"
+    },
+    "eap225-wall-v2": {
+      "openwrt": "24.10.3",
+      "file": "CVFi-Stock-eap225-wall-v2-24.10.3-preview-0.5.19.bin",
+      "sha256": "40169152d502baa6fbcb3d52e5c451f959b3891559b2dd6f3a58a30c1bfc25b7"
+    },
+    "edup-ep-rt2983": {
+      "openwrt": "25.12.4",
+      "file": "CVFi-Stock-edup-ep-rt2983-25.12.4-preview-0.5.19.bin",
+      "sha256": "24b4c3f076200b7a6ed073783bc78a3016250f1d64c9c653788d23f8fabcf6db"
+    },
+    "linksys-ea8300": {
+      "openwrt": "24.10.3",
+      "file": "CVFi-Stock-linksys-ea8300-24.10.3-preview-0.5.19.bin",
+      "sha256": "7e27efba578668d6a6991cbda556a1b4e92f8428d8230c5776f3a1a3115d8198"
+    },
+    "linksys-wrt1900acs": {
+      "openwrt": "24.10.3",
+      "file": "CVFi-Stock-linksys-wrt1900acs-24.10.3-preview-0.5.19.bin",
+      "sha256": "cc23f8a4a43670039750ab4583771450d9adac91cf5e5bf183b72c4567a15b72"
+    },
+    "mercusys-mr70x-v1": {
+      "openwrt": "25.12.5",
+      "file": "CVFi-Stock-mercusys-mr70x-v1-25.12.5-preview-0.5.19.bin",
+      "sha256": "aa922007036b8c85a1525de2f66d383d7af7a06f4bda5bb549e387ca008fbc5e"
+    },
     "netis-nx31": {
       "openwrt": "25.12.5",
-      "file": "CVFi-Stock-netis-nx31-25.12.5-preview-0.5.18.bin",
+      "file": "CVFi-Stock-netis-nx31-25.12.5-preview-0.5.19.bin",
       "sha256": "4173af3a17f4b2d8ba4bb1f1aa0cdf84be1706e62dd4b56ee61aaa2e4f1e194f"
+    },
+    "netis-nx32u": {
+      "openwrt": "25.12.6",
+      "file": "CVFi-Stock-netis-nx32u-25.12.6-preview-0.5.19.bin",
+      "sha256": "879dfedd46838a0b1d7a7322822671e43cb969de177f4c364ed430cbb86474f6"
+    },
+    "newifi-d2": {
+      "openwrt": "24.10.3",
+      "file": "CVFi-Stock-newifi-d2-24.10.3-preview-0.5.19.bin",
+      "sha256": "277a6828fd7c86a2d03740c2c01552b1bddc1d486d4e2cc05c8ef726bdf9de2f"
+    },
+    "ruijie-rg-ew1200g-pro-v1.1": {
+      "openwrt": "24.10.3",
+      "file": "CVFi-Stock-ruijie-rg-ew1200g-pro-v1.1-24.10.3-preview-0.5.19.bin",
+      "sha256": "51eb97368b941374a02ff72b2d9fdab8a206563915686c96cc87c63b6ff89cb1"
+    },
+    "ruijie-rg-ew1300g-v1": {
+      "openwrt": "25.12.5",
+      "file": "CVFi-Stock-ruijie-rg-ew1300g-v1-25.12.5-preview-0.5.19.bin",
+      "sha256": "bb6e4efd5c6da8478c6c5710551049be92cc4dd8409ffdc0420ccfea3d1bea3c"
+    },
+    "ruijie-rg-ew3200gx-pro": {
+      "openwrt": "24.10.5",
+      "file": "CVFi-Stock-ruijie-rg-ew3200gx-pro-24.10.5-preview-0.5.19.bin",
+      "sha256": "98b153dade72be2f16930d75912efd13f8bb8bf919b66aedddcaa9135d7951d5"
+    },
+    "zbt-wg3526-16m": {
+      "openwrt": "24.10.3",
+      "file": "CVFi-Stock-zbt-wg3526-16m-24.10.3-preview-0.5.19.bin",
+      "sha256": "3c4309ddc0e8b638606f9da9304fbc4657302f1ff2893af5027155591e27cdae"
     }
   }
 }
