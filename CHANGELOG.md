@@ -12,6 +12,10 @@ it on a device you can recover, and expect rough edges.
 board in one click, straight from the dashboard. Stock images are now published for
 every supported board.
 
+**More reliable online update and Back to stock.** Updates and stock flashes now
+retry the download and fail fast on a slow link, so a brief network hiccup no
+longer aborts the install.
+
 **Bug fixes and stability improvements.**
 
 ## preview 0.5.18 — 2026-11-27
