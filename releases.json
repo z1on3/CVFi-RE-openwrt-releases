@@ -188,9 +188,51 @@
           "sha256": "5e16f5c5623d8d90faa9bc43e1e35954e8b2f8b736989e4c9506cb9ac1af5f4c",
           "image": "https://eo-sgp-cos.ruijie.com/background/other/2023-10-27/7b9d778c2293490a993760bc68f52396.png",
           "note": ""
+        },
+        {
+          "board": "ruijie-rg-ew1300g-v1",
+          "name": "Ruijie RG-EW1300G v1",
+          "openwrt": "25.12.5",
+          "file": "CVFi-RE-ruijie-rg-ew1300g-v1-25.12.5-preview-0.5.19.bin",
+          "sha256": "0f102fca31907a465adfd433ce10ef37e78f2c8a964c3128ada47223ac511497",
+          "image": "",
+          "note": ""
+        },
+        {
+          "board": "ruijie-rg-ew3200gx-pro",
+          "name": "Ruijie RG-EW3200GX PRO",
+          "openwrt": "24.10.5",
+          "file": "CVFi-RE-ruijie-rg-ew3200gx-pro-24.10.5-preview-0.5.19.bin",
+          "sha256": "c0cc4ba06d8d62dedce4677cd078c8adc246e6c4b9d025b0b020eae019dca0cb",
+          "image": "https://eo-sgp-cos.ruijie.com/background/other/2023-10-30/b2b529094b4d432fa998eba11a445b19.png",
+          "note": ""
+        },
+        {
+          "board": "zbt-wg3526-16m",
+          "name": "ZBT WG3526 (16M)",
+          "openwrt": "24.10.3",
+          "file": "CVFi-RE-zbt-wg3526-16m-24.10.3-preview-0.5.19.bin",
+          "sha256": "ac019589b5d23fea279c89a3ebc9f67b345291c2afcd560aabe180d1f2af8597",
+          "image": "",
+          "note": ""
         }
       ],
-      "node_assets": []
+      "node_assets": [
+        {
+          "type": "firmware",
+          "name": "ESP8266 Node Firmware",
+          "version": "v0.5",
+          "file": "CVFi-RE-ESP8266-node-firmware-v0.5.bin",
+          "sha256": "cda652a35aa21c92fac75a49f2ccee3ea448a9562f6390a5f2ca5c3cb3322e45"
+        },
+        {
+          "type": "littlefs",
+          "name": "ESP8266 Node LittleFS",
+          "version": "v0.5",
+          "file": "CVFi-RE-ESP8266-node-littlefs-v0.5.bin",
+          "sha256": "ca0257f79c4efc0f2d6b493a2227fd0a3621d83df2a6af311bdf626f9b5f7ae3"
+        }
+      ]
     },
     {
       "version": "0.5.18-preview",
