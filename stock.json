@@ -1,0 +1,10 @@
+﻿{
+  "tag": "stock",
+  "boards": {
+    "netis-nx31": {
+      "openwrt": "25.12.5",
+      "file": "CVFi-Stock-netis-nx31-25.12.5-preview-0.5.18.bin",
+      "sha256": "4173af3a17f4b2d8ba4bb1f1aa0cdf84be1706e62dd4b56ee61aaa2e4f1e194f"
+    }
+  }
+}

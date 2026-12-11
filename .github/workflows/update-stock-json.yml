@@ -1,0 +1,47 @@
+name: Update stock.json
+
+# Keeps stock.json (the board -> stock-OpenWrt image map the Settings "Back to
+# stock" button reads) in sync with the fixed `stock` release, so uploading a
+# stock image makes it available on devices with no manual regen step.
+#
+# Fires when the `stock` release is published/edited and can be run by hand.
+
+on:
+  release:
+    types: [published, edited]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-stock-json
+  cancel-in-progress: false
+
+jobs:
+  regen:
+    # Only the fixed `stock` tag carries stock images; ignore version releases.
+    if: github.event_name == 'workflow_dispatch' || github.event.release.tag_name == 'stock'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Regenerate stock.json
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node tools/gen-stock-json.mjs "${{ github.repository }}" > stock.json
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- stock.json; then
+            echo "stock.json already up to date"
+            exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add stock.json
+          git commit -m "chore: auto-regen stock.json (${{ github.event_name }})"
+          git push

@@ -11,6 +11,9 @@ it on a device you can recover, and expect rough edges.
 **New supported device: Netis NX31.** The Netis NX31 (Wi‑Fi 6) can now be flashed
 and receives in‑product updates.
 
+**Back to stock OpenWrt.** New in Settings: flash plain OpenWrt with LuCI for your
+board in one click, straight from the dashboard.
+
 **Bug fixes and stability improvements.**
 
 ## preview 0.5.17 — 2026-10-28
