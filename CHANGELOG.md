@@ -3,6 +3,17 @@
 All notable changes to the CVFi‑RE flashable releases are documented here.
 Entries from before the rename keep the name they were published under.
 
+## preview 0.5.19 — 2026-12-11
+
+**Preview build.** An early look at the next release, published for testing. Flash
+it on a device you can recover, and expect rough edges.
+
+**Back to stock OpenWrt.** New in Settings: flash plain OpenWrt with LuCI for your
+board in one click, straight from the dashboard. Stock images are now published for
+every supported board.
+
+**Bug fixes and stability improvements.**
+
 ## preview 0.5.18 — 2026-11-27
 
 **Preview build.** An early look at the next release, published for testing. Flash

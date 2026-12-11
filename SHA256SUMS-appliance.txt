@@ -1,8 +1,8 @@
-546d2d961304ecfff00e8a623b876e91306cde2b17b433a53d0a7670735e38de  CVFi-RE-orange-pi-one-24.10.3-preview-0.5.18.img.gz
-4314ff7c1ea332527d435d77e8ec68cf3bc3e6937a9957cfb7e4f86d309a4a67  CVFi-RE-orange-pi-pc-24.10.3-preview-0.5.18.img.gz
-2f71a5561d3c163758dea058dd0d0171e20b1c984fccdb464715f945ae907d20  CVFi-RE-orange-pi-zero-3-24.10.3-preview-0.5.18.img.gz
-8edd6ee9ecdd0900187c6b4e339138e802f43e4de0a2da63617add17dd9bfa4e  CVFi-RE-raspberry-pi-3-24.10.3-preview-0.5.18.img.gz
-24ff829195b12db48d271ad501418f1389a2176694daed436760cdd2b398297b  CVFi-RE-raspberry-pi-4-24.10.3-preview-0.5.18.img.gz
-388fdb8933ee7de9b85d62d0b343de6ea32fee4539ea9a1dd68000085a625570  CVFi-RE-raspberry-pi-5-24.10.3-preview-0.5.18.img.gz
-b2da4b266361af264888bbc3c6c97ca6ea99f9f407b7348e182a2819304dd0b9  CVFi-RE-x86-64-24.10.3-preview-0.5.18.img.gz
-c799ba41dee26eef78ab2ab5284965b437b324ab416726b801253ed8a05ee46d  CVFi-RE-x86-64-24.10.3-preview-0.5.18-efi.img.gz
+5a4b0dd1aaa85f290b81b87331110a9389f6020c3074ee84bdf780db377a5114  CVFi-RE-orange-pi-one-24.10.3-preview-0.5.19.img.gz
+58fa3ee52cc8a304c9cb33a6555f99887f6d99da087883f230cceb033c4ae024  CVFi-RE-orange-pi-pc-24.10.3-preview-0.5.19.img.gz
+4330b4b7918952f6937c70217485340d5a2a64ce8ef6740c07d7595d7f3b152b  CVFi-RE-orange-pi-zero-3-24.10.3-preview-0.5.19.img.gz
+10c6ae0202fc855ec5939ed6bfd48d7c259e6677bc3fbe7826c23f704a324b8d  CVFi-RE-raspberry-pi-3-24.10.3-preview-0.5.19.img.gz
+c3463765e1074ffa2f9bbc4e8ae4f3bdf4186a90c319b2aa440eaa087faa74ee  CVFi-RE-raspberry-pi-4-24.10.3-preview-0.5.19.img.gz
+b4b9a99aa4221d758e42e444658ec1ba5fb10837739ad6fe965da138c521e493  CVFi-RE-raspberry-pi-5-24.10.3-preview-0.5.19.img.gz
+7f55d646e0890260228294c36c4d9fb40e5cd2fd9f85ffc5c9bb25c6d49d3012  CVFi-RE-x86-64-24.10.3-preview-0.5.19.img.gz
+2cc32277b32a3f487956437edbad0e2b6f1eff8c86c59f1670ab3a4df45b6a9e  CVFi-RE-x86-64-24.10.3-preview-0.5.19-efi.img.gz
