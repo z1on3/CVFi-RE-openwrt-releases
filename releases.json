@@ -10,51 +10,6 @@
       "notes": "CVFi-RE preview 0.5.19",
       "assets": [
         {
-          "board": "airpho-ar-w410",
-          "name": "AIRPHO AR-W410",
-          "openwrt": "24.10.3",
-          "file": "CVFi-RE-airpho-ar-w410-24.10.3-preview-0.5.19.bin",
-          "sha256": "eff9371762b37fe12b17e2daa7895afa85bfc802ce78fcbdcf0c7aec4ac418f5",
-          "image": "",
-          "note": "ZBT WG3526 (16M) clone — identical image to the ZBT WG3526; in-product updates track the ZBT WG3526 asset."
-        },
-        {
-          "board": "asus-rt-ac68u",
-          "name": "ASUS RT-AC68U",
-          "openwrt": "24.10.5",
-          "file": "CVFi-RE-asus-rt-ac68u-24.10.5-preview-0.5.19.bin",
-          "sha256": "724a2fe7e2d92a7efb33ad672a03adef4c94db7fa87bf502374afdbba2c92976",
-          "image": "https://dlcdnwebimgs.asus.com/gain/6670e848-ba84-47e0-97d5-fd076ac3a137/w185",
-          "note": "⚠ Wi-Fi unsupported on this Broadcom board in OpenWrt — routes over Ethernet only and cannot serve its own hotspot. Use it wired or paired with an external AP node. First flash from stock ASUS uses the .trx (this image is that .trx under a .bin name)."
-        },
-        {
-          "board": "asus-rt-ax52",
-          "name": "ASUS RT-AX52",
-          "openwrt": "25.12.0",
-          "file": "CVFi-RE-asus-rt-ax52-25.12.0-preview-0.5.19.bin",
-          "sha256": "2901e6c68cd5ca035d771c43f98b2e19ce47895a8b9021a81febc4034379a6f3",
-          "image": "https://image.alza.cz/products/Asus23_022/Asus23_022-01.jpg",
-          "note": ""
-        },
-        {
-          "board": "comfast-cf-ew71-v2",
-          "name": "Comfast CF-EW71 v2",
-          "openwrt": "25.12.2",
-          "file": "CVFi-RE-comfast-cf-ew71-v2-25.12.2-preview-0.5.19.bin",
-          "sha256": "bc9cc54403db14cec6aaa36eb0b14a05d9931e8cc89733b4fea0f45885a9ed46",
-          "image": "",
-          "note": ""
-        },
-        {
-          "board": "comfast-cf-ew72-v2",
-          "name": "Comfast CF-EW72 v2",
-          "openwrt": "25.12.5",
-          "file": "CVFi-RE-comfast-cf-ew72-v2-25.12.5-preview-0.5.19.bin",
-          "sha256": "b8a757190b6fba75d508d872a9b39c25a3a3a447494bed12005f73cbb45cbd10",
-          "image": "https://comfastgroup.com/wp-content/uploads/2024/09/cf-ew72-v2.webp",
-          "note": ""
-        },
-        {
           "board": "comfast-cf-n5-v2",
           "name": "Comfast CF-N5 v2",
           "openwrt": "24.10.3",
@@ -272,19 +227,19 @@
         },
         {
           "board": "x86-64",
-          "name": "PC / x86-64 (EFI)",
+          "name": "PC / x86-64 (BIOS)",
           "openwrt": "24.10.3",
-          "file": "CVFi-RE-x86-64-24.10.3-preview-0.5.19-efi.img.gz",
-          "sha256": "2cc32277b32a3f487956437edbad0e2b6f1eff8c86c59f1670ab3a4df45b6a9e",
+          "file": "CVFi-RE-x86-64-24.10.3-preview-0.5.19.img.gz",
+          "sha256": "7f55d646e0890260228294c36c4d9fb40e5cd2fd9f85ffc5c9bb25c6d49d3012",
           "image": "https://upload.wikimedia.org/wikipedia/commons/2/26/Intel_NUC_Mini_PC.jpg",
           "note": ""
         },
         {
           "board": "x86-64",
-          "name": "PC / x86-64 (BIOS)",
+          "name": "PC / x86-64 (EFI)",
           "openwrt": "24.10.3",
-          "file": "CVFi-RE-x86-64-24.10.3-preview-0.5.19.img.gz",
-          "sha256": "7f55d646e0890260228294c36c4d9fb40e5cd2fd9f85ffc5c9bb25c6d49d3012",
+          "file": "CVFi-RE-x86-64-24.10.3-preview-0.5.19-efi.img.gz",
+          "sha256": "2cc32277b32a3f487956437edbad0e2b6f1eff8c86c59f1670ab3a4df45b6a9e",
           "image": "https://upload.wikimedia.org/wikipedia/commons/2/26/Intel_NUC_Mini_PC.jpg",
           "note": ""
         }
