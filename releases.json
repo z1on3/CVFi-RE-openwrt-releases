@@ -14,7 +14,7 @@
           "name": "AIRPHO AR-W410",
           "openwrt": "24.10.3",
           "file": "CVFi-RE-airpho-ar-w410-24.10.3-preview-0.5.18.bin",
-          "sha256": "79257f8dad41fb46f2376ff891edc164c46ea4db6b7b959f9c14b939de20da87",
+          "sha256": "ae922c68b5ce41bdea89553af5b3f02b145e874be113bb7135d8a7aaa2e96bfc",
           "image": "",
           "note": "ZBT WG3526 (16M) clone — identical image to the ZBT WG3526; in-product updates track the ZBT WG3526 asset."
         },
@@ -23,7 +23,7 @@
           "name": "ASUS RT-AC68U",
           "openwrt": "24.10.5",
           "file": "CVFi-RE-asus-rt-ac68u-24.10.5-preview-0.5.18.bin",
-          "sha256": "3f2f0349b99a28071490bda4df8ecd2e65f23a3fb96a5d00974d34c758456f5a",
+          "sha256": "a792b0b73c85c7ce3145a4b4d392cc5dd4ec5829a53ee4b74109d151661a9c25",
           "image": "https://dlcdnwebimgs.asus.com/gain/6670e848-ba84-47e0-97d5-fd076ac3a137/w185",
           "note": "⚠ Wi-Fi unsupported on this Broadcom board in OpenWrt — routes over Ethernet only and cannot serve its own hotspot. Use it wired or paired with an external AP node. First flash from stock ASUS uses the .trx (this image is that .trx under a .bin name)."
         },
@@ -32,7 +32,7 @@
           "name": "ASUS RT-AX52",
           "openwrt": "25.12.0",
           "file": "CVFi-RE-asus-rt-ax52-25.12.0-preview-0.5.18.bin",
-          "sha256": "030c7131ba63e4ba1768f35d86605ccec53e729c463ec7600bbfa637a3e85ed6",
+          "sha256": "71a83f368c9d60826034035bb900e786a6d617dd76543a99985e74d237e0c5d0",
           "image": "https://image.alza.cz/products/Asus23_022/Asus23_022-01.jpg",
           "note": ""
         },
@@ -41,7 +41,7 @@
           "name": "Comfast CF-EW71 v2",
           "openwrt": "25.12.2",
           "file": "CVFi-RE-comfast-cf-ew71-v2-25.12.2-preview-0.5.18.bin",
-          "sha256": "4f60074750908c5ceba0236fcc088f6e292c473c0097f1eaed1df73a6ea18dc9",
+          "sha256": "9e914de26cd977b68988b7e6b305479cfe700756f096e6680704e44a5959cde5",
           "image": "",
           "note": ""
         },
@@ -50,7 +50,7 @@
           "name": "Comfast CF-EW72 v2",
           "openwrt": "25.12.5",
           "file": "CVFi-RE-comfast-cf-ew72-v2-25.12.5-preview-0.5.18.bin",
-          "sha256": "a85b3961380047fd5741d6c26074742e5a2564f1f1bde240a3cec9658c1c5b83",
+          "sha256": "8fb03b935397b865620df09f2c854428029387adb3770fd858346f6f1786cb6b",
           "image": "https://comfastgroup.com/wp-content/uploads/2024/09/cf-ew72-v2.webp",
           "note": ""
         },
@@ -59,7 +59,7 @@
           "name": "Comfast CF-N5 v2",
           "openwrt": "24.10.3",
           "file": "CVFi-RE-comfast-cf-n5-v2-24.10.3-preview-0.5.18.bin",
-          "sha256": "1c8c8c879055b86e30133d45ea95cef2a17eb58d1b42a8dee1cdc2f582f75d38",
+          "sha256": "dd9c8fe6fd656bb602ac2263d5fe201515598242528924e76a156bad7cd53b3d",
           "image": "https://comfastgroup.com/wp-content/uploads/2024/09/cf-n5-v2.webp",
           "note": ""
         },
@@ -68,7 +68,7 @@
           "name": "TP-Link EAP225-Outdoor v1",
           "openwrt": "24.10.3",
           "file": "CVFi-RE-eap225-outdoor-v1-24.10.3-preview-0.5.18.bin",
-          "sha256": "34a20bc07d6d9bb53fe26a28acbff9c6feaa1aeb8447f563521b5ff284c8d063",
+          "sha256": "91a83b93ea5ae0a8941fbddf485c86226d100c22d5b34faf1813db2083b5fc23",
           "image": "",
           "note": "⚠ Experimental — single-port AP-as-gateway image, not yet boot-tested on hardware. Flash only on a device you can recover, and verify one revision (internet + portal + a client session) first."
         },
@@ -77,7 +77,7 @@
           "name": "TP-Link EAP225-Outdoor v3",
           "openwrt": "24.10.3",
           "file": "CVFi-RE-eap225-outdoor-v3-24.10.3-preview-0.5.18.bin",
-          "sha256": "21f7d31eae07d7c700cd94adca9d829f1dcf9b64c9f5598211a404fa552f55a3",
+          "sha256": "12422bc3794df2614b9a0858bd5024c6c497d759940e4258cb06e45dd5a289fe",
           "image": "",
           "note": "⚠ Experimental — single-port AP-as-gateway image, not yet boot-tested on hardware. Flash only on a device you can recover, and verify one revision (internet + portal + a client session) first."
         },
@@ -86,7 +86,7 @@
           "name": "TP-Link EAP225 v1",
           "openwrt": "24.10.3",
           "file": "CVFi-RE-eap225-v1-24.10.3-preview-0.5.18.bin",
-          "sha256": "f5f29ba38191b9a55ec040e923a1b49375f5640191e97580627152f62fde4346",
+          "sha256": "0bd5854d83f579d7ada88b3bcdd09234ee4e07ae27a99d53e008a67213c222d3",
           "image": "",
           "note": "⚠ Experimental — single-port AP-as-gateway image, not yet boot-tested on hardware. Flash only on a device you can recover, and verify one revision (internet + portal + a client session) first."
         },
@@ -95,7 +95,7 @@
           "name": "TP-Link EAP225 v3",
           "openwrt": "24.10.3",
           "file": "CVFi-RE-eap225-v3-24.10.3-preview-0.5.18.bin",
-          "sha256": "aa6e9a081b56837d5f6b06a307ae812de956803c3f8db4b66e90ce29c83952b6",
+          "sha256": "e98c2d0a49b59c97de7ed61281131e32f1bad0e409a09f60487cc1123bd7f6f6",
           "image": "",
           "note": "⚠ Experimental — single-port AP-as-gateway image, not yet boot-tested on hardware. Flash only on a device you can recover, and verify one revision (internet + portal + a client session) first."
         },
@@ -104,7 +104,7 @@
           "name": "TP-Link EAP225 v4",
           "openwrt": "24.10.3",
           "file": "CVFi-RE-eap225-v4-24.10.3-preview-0.5.18.bin",
-          "sha256": "13d383fe462398eea5301a1bf6834718cecb36f4132d19673f57656e6a325303",
+          "sha256": "241f633e724566e929729cc6db985d7483dbaabee82be0ef553af91340516995",
           "image": "",
           "note": "⚠ Experimental — single-port AP-as-gateway image, not yet boot-tested on hardware. Flash only on a device you can recover, and verify one revision (internet + portal + a client session) first."
         },
@@ -113,7 +113,7 @@
           "name": "TP-Link EAP225-Wall v2",
           "openwrt": "24.10.3",
           "file": "CVFi-RE-eap225-wall-v2-24.10.3-preview-0.5.18.bin",
-          "sha256": "6b96d33aa89461d7ed2a60ae82075fabdc160d725efdd23eaae32f7f6fc916b1",
+          "sha256": "23295836615df3989b1e2d594aa45744ab7b81b1a47f9b62b5d54fc6e7de2e14",
           "image": "",
           "note": "⚠ Experimental — single-port AP-as-gateway image, not yet boot-tested on hardware. Flash only on a device you can recover, and verify one revision (internet + portal + a client session) first."
         },
@@ -122,7 +122,7 @@
           "name": "EDUP EP-RT2983",
           "openwrt": "25.12.4",
           "file": "CVFi-RE-edup-ep-rt2983-25.12.4-preview-0.5.18.bin",
-          "sha256": "a34a9325200a9a789e67ad22b6ed0578a3bed4f8734f05caa4876cc56a8360b7",
+          "sha256": "247223b602b47f00f17c65c597150b7b19a4645f126ac640114e3e2b0a2db8b8",
           "image": "",
           "note": ""
         },
@@ -131,7 +131,7 @@
           "name": "Linksys EA8300",
           "openwrt": "24.10.3",
           "file": "CVFi-RE-linksys-ea8300-24.10.3-preview-0.5.18.bin",
-          "sha256": "8f847f6124d5740bb5966a9ce86d375bd92988912e6367df5cfd70c23814c39b",
+          "sha256": "fdda6a5a387b5286bff48ca9af8798b1ef983a7cf5dfe47a02fc0deab50cdcae",
           "image": "",
           "note": ""
         },
@@ -140,7 +140,7 @@
           "name": "Linksys WRT1900ACS",
           "openwrt": "24.10.3",
           "file": "CVFi-RE-linksys-wrt1900acs-24.10.3-preview-0.5.18.bin",
-          "sha256": "e3cc8074aaa8c42726ad9fdd4a417f605e31ddb3ce043abeef5470c22101b566",
+          "sha256": "899d431ef6b00eab4cf1d4a26013eddec5b2e24317a066d5bbcf07b90dfd197e",
           "image": "",
           "note": ""
         },
@@ -149,7 +149,7 @@
           "name": "Mercusys MR70X v1",
           "openwrt": "25.12.5",
           "file": "CVFi-RE-mercusys-mr70x-v1-25.12.5-preview-0.5.18.bin",
-          "sha256": "05952f44be9add219286f3b0e7daffeadf5f176d37b066ea7486bbb1e364a28a",
+          "sha256": "b1ec6ef882e482fae86aa72e5836c297bc41a411928474211b40a97586829472",
           "image": "https://static.mercusys.com/product-image/01_large20201223072930.jpg",
           "note": ""
         },
@@ -158,7 +158,16 @@
           "name": "Netis NX31",
           "openwrt": "25.12.5",
           "file": "CVFi-RE-netis-nx31-25.12.5-preview-0.5.18.bin",
-          "sha256": "33836d2d0a61242f61dfd40448c86cd0eee3f222ade292ef91915b4956327493",
+          "sha256": "85785969d49e2409737e326cbda4f24325dd2e0365c95bbf0c084e68dc6f703e",
+          "image": "",
+          "note": ""
+        },
+        {
+          "board": "netis-nx32u",
+          "name": "Netis NX32U",
+          "openwrt": "25.12.6",
+          "file": "CVFi-RE-netis-nx32u-25.12.6-preview-0.5.18.bin",
+          "sha256": "ae5bded7ae288b82cbf5e1e7c4b6d9ab393904fe48be30ba53b97a6c4f850a13",
           "image": "",
           "note": ""
         },
@@ -167,7 +176,7 @@
           "name": "Newifi D2",
           "openwrt": "24.10.3",
           "file": "CVFi-RE-newifi-d2-24.10.3-preview-0.5.18.bin",
-          "sha256": "19c856f01f7b167dde83be484d40d013f3fc6ddf4e45c977ad76992bc88c3d3d",
+          "sha256": "b693a08182ae62f71b94577faf928a4aa76fbc962d1916efa8ffafd66fe455fa",
           "image": "",
           "note": ""
         },
@@ -176,7 +185,7 @@
           "name": "Ruijie RG-EW1200G PRO v1.1",
           "openwrt": "24.10.3",
           "file": "CVFi-RE-ruijie-rg-ew1200g-pro-v1.1-24.10.3-preview-0.5.18.bin",
-          "sha256": "e17daf49f35870b4a87d2e40c44f1a690110e6291b1f40ce1af55ca0d46fa514",
+          "sha256": "6ced486230305b7b3a58b412669b18e3e1fc7daf861bd2492ef8d1783376aa3b",
           "image": "https://eo-sgp-cos.ruijie.com/background/other/2023-10-27/7b9d778c2293490a993760bc68f52396.png",
           "note": ""
         },
@@ -185,7 +194,7 @@
           "name": "Ruijie RG-EW1300G v1",
           "openwrt": "25.12.5",
           "file": "CVFi-RE-ruijie-rg-ew1300g-v1-25.12.5-preview-0.5.18.bin",
-          "sha256": "6610eda474de7af2ee552f688578484972a40566d7d0dfb13448ee908e6e4346",
+          "sha256": "d05d28548a16e0907082b75782246e7637a5a190952585b29817cdb66d887dc5",
           "image": "",
           "note": ""
         },
@@ -194,7 +203,7 @@
           "name": "Ruijie RG-EW3200GX PRO",
           "openwrt": "24.10.5",
           "file": "CVFi-RE-ruijie-rg-ew3200gx-pro-24.10.5-preview-0.5.18.bin",
-          "sha256": "809207a9fff9938a9b70f8abeeaa2b859fb5e9be84eb4b8559181bb21bc2891a",
+          "sha256": "761c269f2acb617bf195096ece91d6c3690b651e3f9f7914d50a7b278f18ef93",
           "image": "https://eo-sgp-cos.ruijie.com/background/other/2023-10-30/b2b529094b4d432fa998eba11a445b19.png",
           "note": ""
         },
@@ -203,7 +212,7 @@
           "name": "ZBT WG3526 (16M)",
           "openwrt": "24.10.3",
           "file": "CVFi-RE-zbt-wg3526-16m-24.10.3-preview-0.5.18.bin",
-          "sha256": "d02eba0bdf5ae1b17e186cfe8c70a0b2090a6fc92fe9c7305d9996e692372ef2",
+          "sha256": "8179a5de4bd4ca37af55a3178ef7583f6f6eed75e0c4deffbed45613af6a6408",
           "image": "",
           "note": ""
         },
@@ -6070,6 +6079,11 @@
     },
     "netis-nx31": {
       "name": "Netis NX31",
+      "image": "",
+      "note": ""
+    },
+    "netis-nx32u": {
+      "name": "Netis NX32U",
       "image": "",
       "note": ""
     },
