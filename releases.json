@@ -10,69 +10,6 @@
       "notes": "CVFi-RE preview 0.5.19",
       "assets": [
         {
-          "board": "eap225-v4",
-          "name": "TP-Link EAP225 v4",
-          "openwrt": "24.10.3",
-          "file": "CVFi-RE-eap225-v4-24.10.3-preview-0.5.19.bin",
-          "sha256": "ad061824fe54e46d76e9138e5315d126c12faae25ab9914d0e683e27f3b4c5fe",
-          "image": "",
-          "note": "⚠ Experimental — single-port AP-as-gateway image, not yet boot-tested on hardware. Flash only on a device you can recover, and verify one revision (internet + portal + a client session) first."
-        },
-        {
-          "board": "eap225-wall-v2",
-          "name": "TP-Link EAP225-Wall v2",
-          "openwrt": "24.10.3",
-          "file": "CVFi-RE-eap225-wall-v2-24.10.3-preview-0.5.19.bin",
-          "sha256": "077c7acafbff90d1499286cd823da6f208a5a0769fe889cf8e9e88b66aeb6aa0",
-          "image": "",
-          "note": "⚠ Experimental — single-port AP-as-gateway image, not yet boot-tested on hardware. Flash only on a device you can recover, and verify one revision (internet + portal + a client session) first."
-        },
-        {
-          "board": "edup-ep-rt2983",
-          "name": "EDUP EP-RT2983",
-          "openwrt": "25.12.4",
-          "file": "CVFi-RE-edup-ep-rt2983-25.12.4-preview-0.5.19.bin",
-          "sha256": "29865075435efbd6acd8e39027496741b4372b7f30de0cdd71f07feb304449a2",
-          "image": "",
-          "note": ""
-        },
-        {
-          "board": "linksys-ea8300",
-          "name": "Linksys EA8300",
-          "openwrt": "24.10.3",
-          "file": "CVFi-RE-linksys-ea8300-24.10.3-preview-0.5.19.bin",
-          "sha256": "61667e42ef805045f4fb8ac99b5854e2060a949a72f517e7750a5e83bad2264d",
-          "image": "",
-          "note": ""
-        },
-        {
-          "board": "linksys-wrt1900acs",
-          "name": "Linksys WRT1900ACS",
-          "openwrt": "24.10.3",
-          "file": "CVFi-RE-linksys-wrt1900acs-24.10.3-preview-0.5.19.bin",
-          "sha256": "35d287362f602d66209f26243a2abeaef407b66602c050996dce5fec3f740b15",
-          "image": "",
-          "note": ""
-        },
-        {
-          "board": "mercusys-mr70x-v1",
-          "name": "Mercusys MR70X v1",
-          "openwrt": "25.12.5",
-          "file": "CVFi-RE-mercusys-mr70x-v1-25.12.5-preview-0.5.19.bin",
-          "sha256": "cc075c32ab271e4898ab20cb62d2f90363bb5be3b3f54e25863d013a3b0f6e05",
-          "image": "https://static.mercusys.com/product-image/01_large20201223072930.jpg",
-          "note": ""
-        },
-        {
-          "board": "netis-nx31",
-          "name": "Netis NX31",
-          "openwrt": "25.12.5",
-          "file": "CVFi-RE-netis-nx31-25.12.5-preview-0.5.19.bin",
-          "sha256": "0c5507baac6ecb41ff54aad3dfc350e5bc15717690156ff61e9f643a7ee4df08",
-          "image": "",
-          "note": ""
-        },
-        {
           "board": "netis-nx32u",
           "name": "Netis NX32U",
           "openwrt": "25.12.6",
@@ -169,6 +106,78 @@
           "file": "CVFi-RE-comfast-cf-ew72-v2-25.12.5-preview-0.5.19.bin",
           "sha256": "b8a757190b6fba75d508d872a9b39c25a3a3a447494bed12005f73cbb45cbd10",
           "image": "https://comfastgroup.com/wp-content/uploads/2024/09/cf-ew72-v2.webp",
+          "note": ""
+        },
+        {
+          "board": "comfast-cf-n5-v2",
+          "name": "Comfast CF-N5 v2",
+          "openwrt": "24.10.3",
+          "file": "CVFi-RE-comfast-cf-n5-v2-24.10.3-preview-0.5.19.bin",
+          "sha256": "9af827e0e9b5c2145d6ff3bcd3a9320cdaf00d37a1c166f0f910966ae6d625b2",
+          "image": "https://comfastgroup.com/wp-content/uploads/2024/09/cf-n5-v2.webp",
+          "note": ""
+        },
+        {
+          "board": "eap225-outdoor-v1",
+          "name": "TP-Link EAP225-Outdoor v1",
+          "openwrt": "24.10.3",
+          "file": "CVFi-RE-eap225-outdoor-v1-24.10.3-preview-0.5.19.bin",
+          "sha256": "82bbe04d221fedd74266e1bfb8429e873304e13e93c392923aca9bdc6e10f185",
+          "image": "",
+          "note": "⚠ Experimental — single-port AP-as-gateway image, not yet boot-tested on hardware. Flash only on a device you can recover, and verify one revision (internet + portal + a client session) first."
+        },
+        {
+          "board": "eap225-v1",
+          "name": "TP-Link EAP225 v1",
+          "openwrt": "24.10.3",
+          "file": "CVFi-RE-eap225-v1-24.10.3-preview-0.5.19.bin",
+          "sha256": "d542f2e18b3d1063f86d90f2a9d6855f133b1414bf47ef035fcec6ec8442f116",
+          "image": "",
+          "note": "⚠ Experimental — single-port AP-as-gateway image, not yet boot-tested on hardware. Flash only on a device you can recover, and verify one revision (internet + portal + a client session) first."
+        },
+        {
+          "board": "eap225-outdoor-v3",
+          "name": "TP-Link EAP225-Outdoor v3",
+          "openwrt": "24.10.3",
+          "file": "CVFi-RE-eap225-outdoor-v3-24.10.3-preview-0.5.19.bin",
+          "sha256": "4bfc8b551120adb77ed1992389a5d814b54ba8e05a6c65b530183d1b061014c6",
+          "image": "",
+          "note": "⚠ Experimental — single-port AP-as-gateway image, not yet boot-tested on hardware. Flash only on a device you can recover, and verify one revision (internet + portal + a client session) first."
+        },
+        {
+          "board": "eap225-v3",
+          "name": "TP-Link EAP225 v3",
+          "openwrt": "24.10.3",
+          "file": "CVFi-RE-eap225-v3-24.10.3-preview-0.5.19.bin",
+          "sha256": "76bf9e677148a9ee17682a11549045dc38b690f5517d4c0826ceb965214adc9b",
+          "image": "",
+          "note": "⚠ Experimental — single-port AP-as-gateway image, not yet boot-tested on hardware. Flash only on a device you can recover, and verify one revision (internet + portal + a client session) first."
+        },
+        {
+          "board": "eap225-v4",
+          "name": "TP-Link EAP225 v4",
+          "openwrt": "24.10.3",
+          "file": "CVFi-RE-eap225-v4-24.10.3-preview-0.5.19.bin",
+          "sha256": "ad061824fe54e46d76e9138e5315d126c12faae25ab9914d0e683e27f3b4c5fe",
+          "image": "",
+          "note": "⚠ Experimental — single-port AP-as-gateway image, not yet boot-tested on hardware. Flash only on a device you can recover, and verify one revision (internet + portal + a client session) first."
+        },
+        {
+          "board": "eap225-wall-v2",
+          "name": "TP-Link EAP225-Wall v2",
+          "openwrt": "24.10.3",
+          "file": "CVFi-RE-eap225-wall-v2-24.10.3-preview-0.5.19.bin",
+          "sha256": "077c7acafbff90d1499286cd823da6f208a5a0769fe889cf8e9e88b66aeb6aa0",
+          "image": "",
+          "note": "⚠ Experimental — single-port AP-as-gateway image, not yet boot-tested on hardware. Flash only on a device you can recover, and verify one revision (internet + portal + a client session) first."
+        },
+        {
+          "board": "edup-ep-rt2983",
+          "name": "EDUP EP-RT2983",
+          "openwrt": "25.12.4",
+          "file": "CVFi-RE-edup-ep-rt2983-25.12.4-preview-0.5.19.bin",
+          "sha256": "29865075435efbd6acd8e39027496741b4372b7f30de0cdd71f07feb304449a2",
+          "image": "",
           "note": ""
         },
         {
