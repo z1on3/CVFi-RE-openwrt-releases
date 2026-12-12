@@ -10,13 +10,58 @@
       "notes": "CVFi-RE preview 0.5.19",
       "assets": [
         {
-          "board": "airpho-ar-w410",
-          "name": "AIRPHO AR-W410",
-          "openwrt": "24.10.3",
-          "file": "CVFi-RE-airpho-ar-w410-24.10.3-preview-0.5.19.bin",
-          "sha256": "3994667a8835a54985654da65b29a8bbe7a5337baf64b6eafc3679e7ad12f677",
+          "board": "netis-nx32u",
+          "name": "Netis NX32U",
+          "openwrt": "25.12.6",
+          "file": "CVFi-RE-netis-nx32u-25.12.6-preview-0.5.19.bin",
+          "sha256": "6718426e1a27efe799fedb1f814146228e57d0dfca776b746db0f12a2060b72c",
           "image": "",
-          "note": "ZBT WG3526 (16M) clone — identical image to the ZBT WG3526; in-product updates track the ZBT WG3526 asset."
+          "note": ""
+        },
+        {
+          "board": "newifi-d2",
+          "name": "Newifi D2",
+          "openwrt": "24.10.3",
+          "file": "CVFi-RE-newifi-d2-24.10.3-preview-0.5.19.bin",
+          "sha256": "d44b0d533f44877b99c5c0bd00edfae748b65e1ea0115841b353b2a29fb3fc2c",
+          "image": "",
+          "note": ""
+        },
+        {
+          "board": "ruijie-rg-ew1200g-pro-v1.1",
+          "name": "Ruijie RG-EW1200G PRO v1.1",
+          "openwrt": "24.10.3",
+          "file": "CVFi-RE-ruijie-rg-ew1200g-pro-v1.1-24.10.3-preview-0.5.19.bin",
+          "sha256": "300adb8d67a826809bf3589760af173ee7bb8c99bf19ca68107e7d33c66ce10e",
+          "image": "https://eo-sgp-cos.ruijie.com/background/other/2023-10-27/7b9d778c2293490a993760bc68f52396.png",
+          "note": ""
+        },
+        {
+          "board": "ruijie-rg-ew1300g-v1",
+          "name": "Ruijie RG-EW1300G v1",
+          "openwrt": "25.12.5",
+          "file": "CVFi-RE-ruijie-rg-ew1300g-v1-25.12.5-preview-0.5.19.bin",
+          "sha256": "7fd51407c4c6df4410d4e45272f139a4dedd2d62d797ede45d821c9f50a2925c",
+          "image": "",
+          "note": ""
+        },
+        {
+          "board": "ruijie-rg-ew3200gx-pro",
+          "name": "Ruijie RG-EW3200GX PRO",
+          "openwrt": "24.10.5",
+          "file": "CVFi-RE-ruijie-rg-ew3200gx-pro-24.10.5-preview-0.5.19.bin",
+          "sha256": "daf621b3a27406c6877f793ac37f96fb1e06f763618594c31644335bfd82d9d2",
+          "image": "https://eo-sgp-cos.ruijie.com/background/other/2023-10-30/b2b529094b4d432fa998eba11a445b19.png",
+          "note": ""
+        },
+        {
+          "board": "zbt-wg3526-16m",
+          "name": "ZBT WG3526 (16M)",
+          "openwrt": "24.10.3",
+          "file": "CVFi-RE-zbt-wg3526-16m-24.10.3-preview-0.5.19.bin",
+          "sha256": "e4b727cf58bca9f5bd361abad9e8d166dcb3d37325c9834259de9c06a59ffd3f",
+          "image": "",
+          "note": ""
         },
         {
           "board": "asus-rt-ac68u",
@@ -37,6 +82,15 @@
           "note": ""
         },
         {
+          "board": "comfast-cf-ew72-v2",
+          "name": "Comfast CF-EW72 v2",
+          "openwrt": "25.12.5",
+          "file": "CVFi-RE-comfast-cf-ew72-v2-25.12.5-preview-0.5.19.bin",
+          "sha256": "846d199ea5f1d7ccb66db4d875dcfc112e0badbefe9b30ee0ca0ed1a2e7f81ee",
+          "image": "https://comfastgroup.com/wp-content/uploads/2024/09/cf-ew72-v2.webp",
+          "note": ""
+        },
+        {
           "board": "comfast-cf-ew71-v2",
           "name": "Comfast CF-EW71 v2",
           "openwrt": "25.12.2",
@@ -46,13 +100,13 @@
           "note": ""
         },
         {
-          "board": "comfast-cf-ew72-v2",
-          "name": "Comfast CF-EW72 v2",
-          "openwrt": "25.12.5",
-          "file": "CVFi-RE-comfast-cf-ew72-v2-25.12.5-preview-0.5.19.bin",
-          "sha256": "846d199ea5f1d7ccb66db4d875dcfc112e0badbefe9b30ee0ca0ed1a2e7f81ee",
-          "image": "https://comfastgroup.com/wp-content/uploads/2024/09/cf-ew72-v2.webp",
-          "note": ""
+          "board": "airpho-ar-w410",
+          "name": "AIRPHO AR-W410",
+          "openwrt": "24.10.3",
+          "file": "CVFi-RE-airpho-ar-w410-24.10.3-preview-0.5.19.bin",
+          "sha256": "3994667a8835a54985654da65b29a8bbe7a5337baf64b6eafc3679e7ad12f677",
+          "image": "",
+          "note": "ZBT WG3526 (16M) clone — identical image to the ZBT WG3526; in-product updates track the ZBT WG3526 asset."
         },
         {
           "board": "comfast-cf-n5-v2",
@@ -118,105 +172,6 @@
           "note": "⚠ Experimental — single-port AP-as-gateway image, not yet boot-tested on hardware. Flash only on a device you can recover, and verify one revision (internet + portal + a client session) first."
         },
         {
-          "board": "edup-ep-rt2983",
-          "name": "EDUP EP-RT2983",
-          "openwrt": "25.12.4",
-          "file": "CVFi-RE-edup-ep-rt2983-25.12.4-preview-0.5.19.bin",
-          "sha256": "1061e3302548288e16fb4b41fa97d9297cb5d60fedc557983b291d61cb5fbe6a",
-          "image": "",
-          "note": ""
-        },
-        {
-          "board": "linksys-ea8300",
-          "name": "Linksys EA8300",
-          "openwrt": "24.10.3",
-          "file": "CVFi-RE-linksys-ea8300-24.10.3-preview-0.5.19.bin",
-          "sha256": "e64423d9d2f73aac2b77e258a598c0093cab72c322def9f121759e0ca3950047",
-          "image": "",
-          "note": ""
-        },
-        {
-          "board": "linksys-wrt1900acs",
-          "name": "Linksys WRT1900ACS",
-          "openwrt": "24.10.3",
-          "file": "CVFi-RE-linksys-wrt1900acs-24.10.3-preview-0.5.19.bin",
-          "sha256": "63621b98ebac236e4f9443aba1b45e72282f082212768ec658c18f5b49100b4d",
-          "image": "",
-          "note": ""
-        },
-        {
-          "board": "mercusys-mr70x-v1",
-          "name": "Mercusys MR70X v1",
-          "openwrt": "25.12.5",
-          "file": "CVFi-RE-mercusys-mr70x-v1-25.12.5-preview-0.5.19.bin",
-          "sha256": "c9347e28d9d016f58f7624d1fa70c512970efbe0feb87e6d7e003b49370849aa",
-          "image": "https://static.mercusys.com/product-image/01_large20201223072930.jpg",
-          "note": ""
-        },
-        {
-          "board": "netis-nx31",
-          "name": "Netis NX31",
-          "openwrt": "25.12.5",
-          "file": "CVFi-RE-netis-nx31-25.12.5-preview-0.5.19.bin",
-          "sha256": "efa6e374f18035ceffc74f3ec88018536e38ec556b28489c8fd3c813c70c79c5",
-          "image": "",
-          "note": ""
-        },
-        {
-          "board": "netis-nx32u",
-          "name": "Netis NX32U",
-          "openwrt": "25.12.6",
-          "file": "CVFi-RE-netis-nx32u-25.12.6-preview-0.5.19.bin",
-          "sha256": "6718426e1a27efe799fedb1f814146228e57d0dfca776b746db0f12a2060b72c",
-          "image": "",
-          "note": ""
-        },
-        {
-          "board": "newifi-d2",
-          "name": "Newifi D2",
-          "openwrt": "24.10.3",
-          "file": "CVFi-RE-newifi-d2-24.10.3-preview-0.5.19.bin",
-          "sha256": "d44b0d533f44877b99c5c0bd00edfae748b65e1ea0115841b353b2a29fb3fc2c",
-          "image": "",
-          "note": ""
-        },
-        {
-          "board": "ruijie-rg-ew1200g-pro-v1.1",
-          "name": "Ruijie RG-EW1200G PRO v1.1",
-          "openwrt": "24.10.3",
-          "file": "CVFi-RE-ruijie-rg-ew1200g-pro-v1.1-24.10.3-preview-0.5.19.bin",
-          "sha256": "300adb8d67a826809bf3589760af173ee7bb8c99bf19ca68107e7d33c66ce10e",
-          "image": "https://eo-sgp-cos.ruijie.com/background/other/2023-10-27/7b9d778c2293490a993760bc68f52396.png",
-          "note": ""
-        },
-        {
-          "board": "ruijie-rg-ew1300g-v1",
-          "name": "Ruijie RG-EW1300G v1",
-          "openwrt": "25.12.5",
-          "file": "CVFi-RE-ruijie-rg-ew1300g-v1-25.12.5-preview-0.5.19.bin",
-          "sha256": "7fd51407c4c6df4410d4e45272f139a4dedd2d62d797ede45d821c9f50a2925c",
-          "image": "",
-          "note": ""
-        },
-        {
-          "board": "ruijie-rg-ew3200gx-pro",
-          "name": "Ruijie RG-EW3200GX PRO",
-          "openwrt": "24.10.5",
-          "file": "CVFi-RE-ruijie-rg-ew3200gx-pro-24.10.5-preview-0.5.19.bin",
-          "sha256": "daf621b3a27406c6877f793ac37f96fb1e06f763618594c31644335bfd82d9d2",
-          "image": "https://eo-sgp-cos.ruijie.com/background/other/2023-10-30/b2b529094b4d432fa998eba11a445b19.png",
-          "note": ""
-        },
-        {
-          "board": "zbt-wg3526-16m",
-          "name": "ZBT WG3526 (16M)",
-          "openwrt": "24.10.3",
-          "file": "CVFi-RE-zbt-wg3526-16m-24.10.3-preview-0.5.19.bin",
-          "sha256": "e4b727cf58bca9f5bd361abad9e8d166dcb3d37325c9834259de9c06a59ffd3f",
-          "image": "",
-          "note": ""
-        },
-        {
           "board": "orange-pi-one",
           "name": "Orange Pi One",
           "openwrt": "24.10.3",
@@ -272,19 +227,19 @@
         },
         {
           "board": "x86-64",
-          "name": "PC / x86-64 (EFI)",
+          "name": "PC / x86-64 (BIOS)",
           "openwrt": "24.10.3",
-          "file": "CVFi-RE-x86-64-24.10.3-preview-0.5.19-efi.img.gz",
-          "sha256": "f94c4d0ec867a84589c73441dfc93dfe66b8a3da76ae0d3e142d85f22de340ba",
+          "file": "CVFi-RE-x86-64-24.10.3-preview-0.5.19.img.gz",
+          "sha256": "9e9954f836a76e86b24b4aee615df05b736658d9da19f3ecb49d26fcaba52ef5",
           "image": "https://upload.wikimedia.org/wikipedia/commons/2/26/Intel_NUC_Mini_PC.jpg",
           "note": ""
         },
         {
           "board": "x86-64",
-          "name": "PC / x86-64 (BIOS)",
+          "name": "PC / x86-64 (EFI)",
           "openwrt": "24.10.3",
-          "file": "CVFi-RE-x86-64-24.10.3-preview-0.5.19.img.gz",
-          "sha256": "9e9954f836a76e86b24b4aee615df05b736658d9da19f3ecb49d26fcaba52ef5",
+          "file": "CVFi-RE-x86-64-24.10.3-preview-0.5.19-efi.img.gz",
+          "sha256": "f94c4d0ec867a84589c73441dfc93dfe66b8a3da76ae0d3e142d85f22de340ba",
           "image": "https://upload.wikimedia.org/wikipedia/commons/2/26/Intel_NUC_Mini_PC.jpg",
           "note": ""
         }
