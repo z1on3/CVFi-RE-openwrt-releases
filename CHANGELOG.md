@@ -12,9 +12,10 @@ it on a device you can recover, and expect rough edges.
 board in one click, straight from the dashboard. Stock images are now published for
 every supported board.
 
-**More reliable online update and Back to stock.** Updates and stock flashes now
-retry the download and fail fast on a slow link, so a brief network hiccup no
-longer aborts the install.
+**More reliable online update and Back to stock.** Image downloads now go through
+the GitHub API host (instead of github.com, which some ISPs can't reach), retry on a
+slow link, and the update requests no longer time out on a slow phone/wifi link — a
+brief network hiccup no longer aborts the install.
 
 **Bug fixes and stability improvements.**
 

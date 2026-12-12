@@ -1,2 +1,2 @@
 cda652a35aa21c92fac75a49f2ccee3ea448a9562f6390a5f2ca5c3cb3322e45  CVFi-RE-ESP8266-node-firmware-v0.5.bin
-3b2c2f9bcf6545b76cc397f4ef8693c3f4e652ccd5db46768f72e1e594a23ae6  CVFi-RE-ESP8266-node-littlefs-v0.5.bin
+c0b213a77b23025a6138d8d7568841fab2e961a9e663b070014a0b05ddf9cbeb  CVFi-RE-ESP8266-node-littlefs-v0.5.bin
