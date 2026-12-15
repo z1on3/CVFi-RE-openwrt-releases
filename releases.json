@@ -10,6 +10,26 @@
       "notes": "CVFi-RE preview 0.5.195",
       "assets": [
         {
+          "board": "netis-nx32u",
+          "name": "Netis NX32U",
+          "openwrt": "25.12.6",
+          "file": "CVFi-RE-netis-nx32u-25.12.6-preview-0.5.195.bin",
+          "sha256": "ee125af2c9f87288e2679ad99deff51d9c4db64086c93eac60c38b826c57ba89",
+          "image": "https://www.netisru.com/uploads/image/20240518/3843e1823b2b9f13e9ca72cc99728e43.jpg",
+          "note": "",
+          "recommended": true
+        },
+        {
+          "board": "netis-nx31",
+          "name": "Netis NX31",
+          "openwrt": "25.12.5",
+          "file": "CVFi-RE-netis-nx31-25.12.5-preview-0.5.195.bin",
+          "sha256": "11accbb1134e5977019ab035eb2474a2a9e89c64867a64c2b47039e7922339f0",
+          "image": "https://www.netis-systems.com/uploads/image/20240518/af456b9531ea05bd5b0bb1c0c68450c6.jpg",
+          "note": "",
+          "recommended": true
+        },
+        {
           "board": "airpho-ar-w410",
           "name": "AIRPHO AR-W410",
           "openwrt": "24.10.3",
@@ -181,24 +201,6 @@
           "note": ""
         },
         {
-          "board": "netis-nx31",
-          "name": "Netis NX31",
-          "openwrt": "25.12.5",
-          "file": "CVFi-RE-netis-nx31-25.12.5-preview-0.5.195.bin",
-          "sha256": "11accbb1134e5977019ab035eb2474a2a9e89c64867a64c2b47039e7922339f0",
-          "image": "",
-          "note": ""
-        },
-        {
-          "board": "netis-nx32u",
-          "name": "Netis NX32U",
-          "openwrt": "25.12.6",
-          "file": "CVFi-RE-netis-nx32u-25.12.6-preview-0.5.195.bin",
-          "sha256": "ee125af2c9f87288e2679ad99deff51d9c4db64086c93eac60c38b826c57ba89",
-          "image": "",
-          "note": ""
-        },
-        {
           "board": "newifi-d2",
           "name": "Newifi D2",
           "openwrt": "24.10.3",
@@ -342,6 +344,26 @@
       "notes": "CVFi-RE preview 0.5.19",
       "assets": [
         {
+          "board": "netis-nx32u",
+          "name": "Netis NX32U",
+          "openwrt": "25.12.6",
+          "file": "CVFi-RE-netis-nx32u-25.12.6-preview-0.5.19.bin",
+          "sha256": "416558a8f5ef6fc6d4e828231fc2fff8b45e51e7c8bdced1a74adfb1a590baf0",
+          "image": "https://www.netisru.com/uploads/image/20240518/3843e1823b2b9f13e9ca72cc99728e43.jpg",
+          "note": "",
+          "recommended": true
+        },
+        {
+          "board": "netis-nx31",
+          "name": "Netis NX31",
+          "openwrt": "25.12.5",
+          "file": "CVFi-RE-netis-nx31-25.12.5-preview-0.5.19.bin",
+          "sha256": "cc13d4c5756c787d405aa9cd8e13e65e961043189b76e3481c619078621a02b7",
+          "image": "https://www.netis-systems.com/uploads/image/20240518/af456b9531ea05bd5b0bb1c0c68450c6.jpg",
+          "note": "",
+          "recommended": true
+        },
+        {
           "board": "airpho-ar-w410",
           "name": "AIRPHO AR-W410",
           "openwrt": "24.10.3",
@@ -483,24 +505,6 @@
           "file": "CVFi-RE-mercusys-mr70x-v1-25.12.5-preview-0.5.19.bin",
           "sha256": "5bd4472b3d370fd31019193823c10e211dd795c9931bad1acc2830f762ef71e8",
           "image": "https://static.mercusys.com/product-image/01_large20201223072930.jpg",
-          "note": ""
-        },
-        {
-          "board": "netis-nx31",
-          "name": "Netis NX31",
-          "openwrt": "25.12.5",
-          "file": "CVFi-RE-netis-nx31-25.12.5-preview-0.5.19.bin",
-          "sha256": "cc13d4c5756c787d405aa9cd8e13e65e961043189b76e3481c619078621a02b7",
-          "image": "",
-          "note": ""
-        },
-        {
-          "board": "netis-nx32u",
-          "name": "Netis NX32U",
-          "openwrt": "25.12.6",
-          "file": "CVFi-RE-netis-nx32u-25.12.6-preview-0.5.19.bin",
-          "sha256": "416558a8f5ef6fc6d4e828231fc2fff8b45e51e7c8bdced1a74adfb1a590baf0",
-          "image": "",
           "note": ""
         },
         {
@@ -647,6 +651,26 @@
       "notes": "CVFi-RE preview 0.5.18",
       "assets": [
         {
+          "board": "netis-nx32u",
+          "name": "Netis NX32U",
+          "openwrt": "25.12.6",
+          "file": "CVFi-RE-netis-nx32u-25.12.6-preview-0.5.18.bin",
+          "sha256": "ae5bded7ae288b82cbf5e1e7c4b6d9ab393904fe48be30ba53b97a6c4f850a13",
+          "image": "https://www.netisru.com/uploads/image/20240518/3843e1823b2b9f13e9ca72cc99728e43.jpg",
+          "note": "",
+          "recommended": true
+        },
+        {
+          "board": "netis-nx31",
+          "name": "Netis NX31",
+          "openwrt": "25.12.5",
+          "file": "CVFi-RE-netis-nx31-25.12.5-preview-0.5.18.bin",
+          "sha256": "85785969d49e2409737e326cbda4f24325dd2e0365c95bbf0c084e68dc6f703e",
+          "image": "https://www.netis-systems.com/uploads/image/20240518/af456b9531ea05bd5b0bb1c0c68450c6.jpg",
+          "note": "",
+          "recommended": true
+        },
+        {
           "board": "airpho-ar-w410",
           "name": "AIRPHO AR-W410",
           "openwrt": "24.10.3",
@@ -788,24 +812,6 @@
           "file": "CVFi-RE-mercusys-mr70x-v1-25.12.5-preview-0.5.18.bin",
           "sha256": "b1ec6ef882e482fae86aa72e5836c297bc41a411928474211b40a97586829472",
           "image": "https://static.mercusys.com/product-image/01_large20201223072930.jpg",
-          "note": ""
-        },
-        {
-          "board": "netis-nx31",
-          "name": "Netis NX31",
-          "openwrt": "25.12.5",
-          "file": "CVFi-RE-netis-nx31-25.12.5-preview-0.5.18.bin",
-          "sha256": "85785969d49e2409737e326cbda4f24325dd2e0365c95bbf0c084e68dc6f703e",
-          "image": "",
-          "note": ""
-        },
-        {
-          "board": "netis-nx32u",
-          "name": "Netis NX32U",
-          "openwrt": "25.12.6",
-          "file": "CVFi-RE-netis-nx32u-25.12.6-preview-0.5.18.bin",
-          "sha256": "ae5bded7ae288b82cbf5e1e7c4b6d9ab393904fe48be30ba53b97a6c4f850a13",
-          "image": "",
           "note": ""
         },
         {
@@ -6503,12 +6509,12 @@
     },
     "netis-nx31": {
       "name": "Netis NX31",
-      "image": "",
+      "image": "https://www.netis-systems.com/uploads/image/20240518/af456b9531ea05bd5b0bb1c0c68450c6.jpg",
       "note": ""
     },
     "netis-nx32u": {
       "name": "Netis NX32U",
-      "image": "",
+      "image": "https://www.netisru.com/uploads/image/20240518/3843e1823b2b9f13e9ca72cc99728e43.jpg",
       "note": ""
     },
     "newifi-d2": {
