@@ -7,6 +7,7 @@ c4064a3a2ce21d3e2705dffb739ba5e41b547045d176a280f219f14d731eefc3  CVFi-RE-airpho
 60ad4c46b81c9c33e586a89a336d49fc7e086b3dacab84174bcf2ca55039db9c  CVFi-RE-airpho-ar-w410-24.10.3-preview-0.5.17.bin
 ae922c68b5ce41bdea89553af5b3f02b145e874be113bb7135d8a7aaa2e96bfc  CVFi-RE-airpho-ar-w410-24.10.3-preview-0.5.18.bin
 b0b8b7cacb5d775b7539d1cc5b3869dda575b54b2665b84940b8f0cdc79defcc  CVFi-RE-airpho-ar-w410-24.10.3-preview-0.5.19.bin
+1f470b450166bb61a9934bafd3f181ae6a10b87e201db65de23175f974a1fe98  CVFi-RE-airpho-ar-w410-24.10.3-preview-0.5.195.bin
 396e70cebf1ad7f88eb982e0aeeee94eb8514d1058c7abc8e949392aeb50746c  CVFi-RE-airpho-ar-w410-24.10.3-preview-0.5.20.bin
 a5723c5f1ce260cfb79f5a52c390adcdf5383086ab04ffbaf946bc233051c11e  CVFi-RE-airpho-ar-w410-24.10.3-stable-0.5.0.bin
 0877513ce355afffeae03af94b2e2b373997c719a1088a6759563cfe08f688d2  CVFi-RE-asus-rt-ac68u-24.10.5-0.5.1d-unreleased.bin
@@ -18,8 +19,11 @@ bc9fddeb0254803eeea87f9dac09d09e3ccb9e7569ee79f3ced1f76e3c5acc8d  CVFi-RE-asus-r
 c6bd110349beeb22ea7fa96de39ff773959e568b1b20946e366ea59ecab5a9b9  CVFi-RE-asus-rt-ac68u-24.10.5-preview-0.5.17.bin
 a792b0b73c85c7ce3145a4b4d392cc5dd4ec5829a53ee4b74109d151661a9c25  CVFi-RE-asus-rt-ac68u-24.10.5-preview-0.5.18.bin
 7d7dae7d2d3bac67ec3871fb6c974170c4011f13de501d7e8d9da04978370b1a  CVFi-RE-asus-rt-ac68u-24.10.5-preview-0.5.19.bin
+bbec2e541271afcda2ca39d6b993199c744a30f8b92470d948427234bc110756  CVFi-RE-asus-rt-ac68u-24.10.5-preview-0.5.195.bin
 4cd243e44de7a013e51bfac30314850bf6c1657ecee1f80147eebda567e7caf2  CVFi-RE-asus-rt-ac68u-24.10.5-preview-0.5.20.bin
 2099e3234a0a130323f6420ae235943e90e1a1872bee42b96a6a1cea2ae632f5  CVFi-RE-asus-rt-ac68u-24.10.5-stable-0.5.0.bin
+9492d13222092ef118ac2dfa47e4339e71a7a72875f579e94513c09e3fd571ea  CVFi-RE-asus-rt-ax52-25.12.0-0.5.191.bin
+dd626e375a5a735ab232a294177a7de8a84d4bab79d539c338c9408bbbd9c9ca  CVFi-RE-asus-rt-ax52-25.12.0-0.5.195.bin
 18e1942e1ebaf4a4c3b94bc1ce45bc8c28a8a2d85c9cb08261d2e2a3a6bdd716  CVFi-RE-asus-rt-ax52-25.12.0-0.5.1d-unreleased.bin
 3f13a89b1b8714a1b9cb1a4344a7f5904da620d2b0dbc2ee23c0f668eb6ac20e  CVFi-RE-asus-rt-ax52-25.12.0-preview-0.5.1.bin
 3dac754d87383f3841ebf3540e5cccbcbd011c00455c5085e79e28d3007f0712  CVFi-RE-asus-rt-ax52-25.12.0-preview-0.5.13.bin
@@ -29,6 +33,7 @@ a792b0b73c85c7ce3145a4b4d392cc5dd4ec5829a53ee4b74109d151661a9c25  CVFi-RE-asus-r
 27c493d4ab762ffa87d9e6b5bf5d1ec43f366ab2fa1e89ae189f15a1b0abfddf  CVFi-RE-asus-rt-ax52-25.12.0-preview-0.5.17.bin
 71a83f368c9d60826034035bb900e786a6d617dd76543a99985e74d237e0c5d0  CVFi-RE-asus-rt-ax52-25.12.0-preview-0.5.18.bin
 185c85d0eb4eeb8421b525af7bb14660d7d2332bee4a8b501a2fcf1db4241d7e  CVFi-RE-asus-rt-ax52-25.12.0-preview-0.5.19.bin
+4b09e6ccdccbe68ab6388ff76299eef58a28aabeb8387eb5cfdf58e3cafc8ba6  CVFi-RE-asus-rt-ax52-25.12.0-preview-0.5.195.bin
 b47fb53057ca2e23f3ac9f4048512fcf410963e49f903e144a891d0a62213cd8  CVFi-RE-asus-rt-ax52-25.12.0-preview-0.5.20.bin
 80b044b4835b99b1977d2a9fa8ed361e206730b621874007ed299c9c6c84f242  CVFi-RE-asus-rt-ax52-25.12.0-stable-0.5.0.bin
 a72e925fff6b58fb5460f085d568a78867edeaf779ea4d2a790e6121817c5cf3  CVFi-RE-comfast-cf-ew71-v2-25.12.2-0.5.1d-unreleased.bin
@@ -40,6 +45,7 @@ d50bab0cfa97688632313490728a06f61815be96c4dbc149c505e750a48a6f6d  CVFi-RE-comfas
 f8a9cbad2a23959e32b7e6d9258ac6ba86bd3ce0d9e5c93a1379ef7922b4c88f  CVFi-RE-comfast-cf-ew71-v2-25.12.2-preview-0.5.17.bin
 9e914de26cd977b68988b7e6b305479cfe700756f096e6680704e44a5959cde5  CVFi-RE-comfast-cf-ew71-v2-25.12.2-preview-0.5.18.bin
 2046d0b1589929a57315440fd3e5dadb4286af631ff1af34022060f6dfbd17d6  CVFi-RE-comfast-cf-ew71-v2-25.12.2-preview-0.5.19.bin
+ac9ea96182b8a4cd693f20a6b496860af483588a6ed0e2690a73c42b1b665f1d  CVFi-RE-comfast-cf-ew71-v2-25.12.2-preview-0.5.195.bin
 61889fee00d83ec6780ba2a62bbb6236ab0571e349eded773ff4f96eb186d112  CVFi-RE-comfast-cf-ew71-v2-25.12.2-preview-0.5.20.bin
 b596f70ec5ce5d11d5b9a2576e89542f1c71683010cbaad1a4526351b584d46c  CVFi-RE-comfast-cf-ew71-v2-25.12.2-stable-0.5.0.bin
 2b2cf9940965631eb98912bacec6838373870a8f581b5a698fc559a3248ae0b0  CVFi-RE-comfast-cf-ew72-v2-25.12.5-0.5.1d-unreleased.bin
@@ -51,6 +57,7 @@ af255c011c6642dfeed7dc20ae5aad054484b9d2e8673554ab7bb5540da401ea  CVFi-RE-comfas
 d203009b60de31ca1da371a50c5babbe6584a37a4f87391f835aa8063251b5c9  CVFi-RE-comfast-cf-ew72-v2-25.12.5-preview-0.5.17.bin
 8fb03b935397b865620df09f2c854428029387adb3770fd858346f6f1786cb6b  CVFi-RE-comfast-cf-ew72-v2-25.12.5-preview-0.5.18.bin
 ad3ae3c1177a22b77055030a3af414dbb4d4d255db2588802cba8d48c3add5ab  CVFi-RE-comfast-cf-ew72-v2-25.12.5-preview-0.5.19.bin
+4642f85a1c9b311c07b80809a24593cd52e954998c53fb3269612762118164bb  CVFi-RE-comfast-cf-ew72-v2-25.12.5-preview-0.5.195.bin
 8e98288506f48be50dc33f611e2c413ae63ed4f0e116e9b6ce8378f727d5ecee  CVFi-RE-comfast-cf-ew72-v2-25.12.5-preview-0.5.20.bin
 7eed2befd8f4cda8422da828053ed16fff4d363e59e83f8ff712f40c837235e9  CVFi-RE-comfast-cf-ew72-v2-25.12.5-stable-0.5.0.bin
 9b2c2035e6ae13d560d9f751b291eddabc8092b01edd6cad01e3aa75d813b860  CVFi-RE-comfast-cf-n5-v2-24.10.3-0.5.1d-unreleased.bin
@@ -62,8 +69,11 @@ df52e2e90a9c18916280d4b343c368107abb7189d65cf6c9f99d0541517f4af4  CVFi-RE-comfas
 1c4d9f46b254f199a7dd432586fa0cb0e12c5c8c0ff773fe9f21fd1147827ae6  CVFi-RE-comfast-cf-n5-v2-24.10.3-preview-0.5.17.bin
 dd9c8fe6fd656bb602ac2263d5fe201515598242528924e76a156bad7cd53b3d  CVFi-RE-comfast-cf-n5-v2-24.10.3-preview-0.5.18.bin
 f8d1272573cf59a20781327644b5aff2116ac0d076d4ecf9c061aa1718755dc1  CVFi-RE-comfast-cf-n5-v2-24.10.3-preview-0.5.19.bin
+716baa56c34a6c7bebc678d6b713c7fbd7b5645256cedd74025b10751e452ad5  CVFi-RE-comfast-cf-n5-v2-24.10.3-preview-0.5.195.bin
 93b46e2c053c32c8dac54481d23c7d0c5b7747327b929c679d8a1943902aca0f  CVFi-RE-comfast-cf-n5-v2-24.10.3-preview-0.5.20.bin
 a5723c5f1ce260cfb79f5a52c390adcdf5383086ab04ffbaf946bc233051c11e  CVFi-RE-comfast-cf-n5-v2-24.10.3-stable-0.5.0.bin
+63cf7cdfea901ae9ecfba87fc78d14c90a04c42c0bd0a5aadf778659209cba41  CVFi-RE-comfast-cf-wr631ax-25.12.6-0.5.195.bin
+bc19c7dbdb447f178d142a921d9186a487ec6548de4bf07acaf30bc2344b6cb4  CVFi-RE-comfast-cf-wr631ax-25.12.6-preview-0.5.195.bin
 fd0ef3f8663925e5e5259740baf654664977c8574efe645ff9c00889a037065a  CVFi-RE-eap225-outdoor-v1-24.10.3-0.5.1d-unreleased.bin
 291dea28c754f55c88809d8602bf2fe2cc12d431cb338e991642178c9ae9df6c  CVFi-RE-eap225-outdoor-v1-24.10.3-preview-0.5.1.bin
 f968e4b308dfed1041fdfbdc0b8764c537a4aaf3c991035a2dd84100706187d4  CVFi-RE-eap225-outdoor-v1-24.10.3-preview-0.5.13.bin
@@ -73,6 +83,7 @@ f54194d52e5285d62cceba548bfdee5c030c335fb8484b20dde76be3f3f0241b  CVFi-RE-eap225
 24121cbf9d59763037fa46c0b261e42116156c3257c32794ae178409ae00cf83  CVFi-RE-eap225-outdoor-v1-24.10.3-preview-0.5.17.bin
 91a83b93ea5ae0a8941fbddf485c86226d100c22d5b34faf1813db2083b5fc23  CVFi-RE-eap225-outdoor-v1-24.10.3-preview-0.5.18.bin
 5ebf5f96dd509a2d6a0399035353c9e9ed9d1441dfbbcb144e839ffc754aa028  CVFi-RE-eap225-outdoor-v1-24.10.3-preview-0.5.19.bin
+2d417f478f77c03f2166e3dd2a56a074f8c012d93e204cf7cdb16f4495301923  CVFi-RE-eap225-outdoor-v1-24.10.3-preview-0.5.195.bin
 5c7e37b1754735473dfa8c0d5b83d458a03557f5a256ab7937a481cf80e52809  CVFi-RE-eap225-outdoor-v1-24.10.3-preview-0.5.20.bin
 5acd49d6e9fe327f68db94ccb2ca9a4ee015d19ae3f5676a2fac13db8323aae4  CVFi-RE-eap225-outdoor-v1-24.10.3-stable-0.5.0.bin
 af0aad8082216d322d3a7590a221c7a9a2f0709f7ef836aaa1da938af6162719  CVFi-RE-eap225-outdoor-v3-24.10.3-0.5.1d-unreleased.bin
@@ -84,6 +95,7 @@ cf3d5da9e73f4451b3340af449b3b7fe91f3677e55ad2b929124cb4edec9820d  CVFi-RE-eap225
 1aaf2271ee67a710449d93ddca3aa268d39fb181a2312dbc3ac89224bed74bb8  CVFi-RE-eap225-outdoor-v3-24.10.3-preview-0.5.17.bin
 12422bc3794df2614b9a0858bd5024c6c497d759940e4258cb06e45dd5a289fe  CVFi-RE-eap225-outdoor-v3-24.10.3-preview-0.5.18.bin
 181f159a9cd8fd77ca1ad7fd0999738654ed87aea307f5364e2bb7dab7eaf209  CVFi-RE-eap225-outdoor-v3-24.10.3-preview-0.5.19.bin
+f77b8f7c55efcfc862182dfc68117c33e78502a12a805f64bbc94194dce58c4c  CVFi-RE-eap225-outdoor-v3-24.10.3-preview-0.5.195.bin
 a7fe64e4ff51c8179cd69319af3923caa10a0ab01926f8d6f1830071bfdc99a0  CVFi-RE-eap225-outdoor-v3-24.10.3-preview-0.5.20.bin
 3aeaad8e932fffd7e256ae6ab6509526eeb4517d9732c51a8e67c9104e9583b6  CVFi-RE-eap225-outdoor-v3-24.10.3-stable-0.5.0.bin
 7ee77c22d1793e4eb8d8a9e8013f09c87a7eeb6ec7eb7e6f03082d551f68acca  CVFi-RE-eap225-v1-24.10.3-0.5.1d-unreleased.bin
@@ -95,6 +107,7 @@ f8ff6b2721c72a9fa8396bead643ea1c22454ce246ccc49df7829e756be02858  CVFi-RE-eap225
 5310abd62af8da6466d77cf7e7866a24da735d0fb5ff1a760b046975fca43b3a  CVFi-RE-eap225-v1-24.10.3-preview-0.5.17.bin
 0bd5854d83f579d7ada88b3bcdd09234ee4e07ae27a99d53e008a67213c222d3  CVFi-RE-eap225-v1-24.10.3-preview-0.5.18.bin
 fd8fd1d393a9b29a7a367854f03e75fd0d1eb411f219375200408d58b798c174  CVFi-RE-eap225-v1-24.10.3-preview-0.5.19.bin
+9dd0989b9afb621ad0e589d439d2707dd3a7903edd54dfc10180691f884d499e  CVFi-RE-eap225-v1-24.10.3-preview-0.5.195.bin
 6626beb67faece0c0dc8366f7f1c25cf358b0f965dae78c192cd0f02e1fe3bb3  CVFi-RE-eap225-v1-24.10.3-preview-0.5.20.bin
 516aa5d3162013d9ff8dbf2f756bc214f55493d67158b0cb9d5a7d05d5e90202  CVFi-RE-eap225-v1-24.10.3-stable-0.5.0.bin
 f1326c62cdd96f85c99b29b162e1488027d5f3963ec72e2e52c8dfc4b5b9cd7e  CVFi-RE-eap225-v3-24.10.3-0.5.1d-unreleased.bin
@@ -106,6 +119,7 @@ ac4fa040b7ebaa87f4aefcf6217a5c87cd0adb166f0a5d0c51b49a405ef3c77a  CVFi-RE-eap225
 353674151e0203bbe2d9a228b9ebfb1d81b30a8860753fb301df4c206e8daf5c  CVFi-RE-eap225-v3-24.10.3-preview-0.5.17.bin
 e98c2d0a49b59c97de7ed61281131e32f1bad0e409a09f60487cc1123bd7f6f6  CVFi-RE-eap225-v3-24.10.3-preview-0.5.18.bin
 5f2aa7e88ce0f2481802a9fc0f53dd1c18c6fbfb280da3815720e3ef7a5331f9  CVFi-RE-eap225-v3-24.10.3-preview-0.5.19.bin
+f41d32c23d3d3e771c646c900ffae371f290ba7231f7e2de75532cafd0b61f72  CVFi-RE-eap225-v3-24.10.3-preview-0.5.195.bin
 6eb24f4aeefe4b68f54906b12eb6b83c5be97e260f9073632e8f369a01fec1be  CVFi-RE-eap225-v3-24.10.3-preview-0.5.20.bin
 b61793c4ce4f04637f203cf7cec2d1d48d0d7b1375786ff3a315f32ad11687f5  CVFi-RE-eap225-v3-24.10.3-stable-0.5.0.bin
 8631de3c617a4ab170d6903191e628bf6a204099e61c92922d7db0cfd3d39d05  CVFi-RE-eap225-v4-24.10.3-0.5.1d-unreleased.bin
@@ -117,6 +131,7 @@ d8ded792ee5f3b3ac0aa79c4ed57993a9d8217e6ee6ee84ee468dda9599401ff  CVFi-RE-eap225
 7be56ea2736f2b689140a47adb0e17f9aa385925529fb501ec3f4351104501bd  CVFi-RE-eap225-v4-24.10.3-preview-0.5.17.bin
 241f633e724566e929729cc6db985d7483dbaabee82be0ef553af91340516995  CVFi-RE-eap225-v4-24.10.3-preview-0.5.18.bin
 835d03aa233a05256f254d265cd0dd2332e3f99c76f8b920b3b40e409ffc50b3  CVFi-RE-eap225-v4-24.10.3-preview-0.5.19.bin
+4311367dd88cdefc9c19d32cc58857cf7e569d3bdefc243bb56192e03b4e0ae8  CVFi-RE-eap225-v4-24.10.3-preview-0.5.195.bin
 22e4b6f9d27abcea1f66fa51f51dbf10481c53fde3df828b6edc5b6c775474d2  CVFi-RE-eap225-v4-24.10.3-preview-0.5.20.bin
 25e67b09c181b918ed6d58ff8e661c3b887a3c0a1278eb137fa613a745bda101  CVFi-RE-eap225-v4-24.10.3-stable-0.5.0.bin
 43ba4236885409b6a264841dad60303b3d2106b8e235ac1845cde89300f01c02  CVFi-RE-eap225-wall-v2-24.10.3-0.5.1d-unreleased.bin
@@ -128,6 +143,7 @@ c209a57d2cbb05e8b5e3fbc8fc45ef281e96a6e74b6624076f8a72983b8956fd  CVFi-RE-eap225
 d1abd7c5ab3adb94b44cf076fbaf4ad64f91228b02fee8cea634cd5bdab934bf  CVFi-RE-eap225-wall-v2-24.10.3-preview-0.5.17.bin
 23295836615df3989b1e2d594aa45744ab7b81b1a47f9b62b5d54fc6e7de2e14  CVFi-RE-eap225-wall-v2-24.10.3-preview-0.5.18.bin
 fb4e53108603895cf1771c1c928ec34ce80db9a157052bd48e7ae38d7108a488  CVFi-RE-eap225-wall-v2-24.10.3-preview-0.5.19.bin
+cd6d8b7b694433dece5d759a0387bad81119fbcff5c68588de226624348f0672  CVFi-RE-eap225-wall-v2-24.10.3-preview-0.5.195.bin
 6eb71de9295f932c18d27749dec60682c257c068bf61d535bd483745d5a78c11  CVFi-RE-eap225-wall-v2-24.10.3-preview-0.5.20.bin
 982ced98445dc43bb189fb8f4fed10c55ee15efc5d667c58cf1965f26cf658ed  CVFi-RE-eap225-wall-v2-24.10.3-stable-0.5.0.bin
 eb81bf8feccf4459c60eb26257c75d15f4b00f5feaafcf1dcee0cb79efa44c35  CVFi-RE-edup-ep-rt2983-25.12.4-0.5.1d-unreleased.bin
@@ -139,8 +155,13 @@ b3f0495d12c6ab4ab85e5fa8295cd384963cf81d7a1ba72de8e4f070117f32f2  CVFi-RE-edup-e
 3cf19ac6372d5501e7e34dc6fe67d88204b40d8445ffd066b5aeb701ed0cde01  CVFi-RE-edup-ep-rt2983-25.12.4-preview-0.5.17.bin
 247223b602b47f00f17c65c597150b7b19a4645f126ac640114e3e2b0a2db8b8  CVFi-RE-edup-ep-rt2983-25.12.4-preview-0.5.18.bin
 2a88fd4729f805d1a9eea5f8ffff4f33d23bb4c27cebc04d7b27285ce39e41ff  CVFi-RE-edup-ep-rt2983-25.12.4-preview-0.5.19.bin
+8ac33f0fd54b3f4a9312ec80ee931f8ddb06a51cc340e1eba42e1aacef1a086c  CVFi-RE-edup-ep-rt2983-25.12.4-preview-0.5.195.bin
 f12bbeb02c9ec51820cb3b2a97c0bb2fdb2a976265ddffbbc92c72770b8302d7  CVFi-RE-edup-ep-rt2983-25.12.4-preview-0.5.20.bin
 49bf81eaa778ad450bb5b27bd4136ec1418974d1093da632a429f61a3caec24e  CVFi-RE-edup-ep-rt2983-25.12.4-stable-0.5.0.bin
+1c1511c588380c6e27126f7f3e53c8bfb2baa1db7bc3cd3a5f0108076c433d30  CVFi-RE-edup-rt2980-112m-25.12.6-0.5.195.bin
+0078a9f6448f006ee86bf0665142e6e0f73507f62b3f6e31c82d691069185c15  CVFi-RE-edup-rt2980-112m-25.12.6-preview-0.5.195.bin
+e0f29cd96a9ede7407cabded2e3037cbfde9edfcda7119fb471d7778c0f8d893  CVFi-RE-edup-rt2980-25.12.6-0.5.195.bin
+29301923573a32da4b84c02658c327e87471396d9aeb2f12e179d2e9b0657a2d  CVFi-RE-edup-rt2980-25.12.6-preview-0.5.195.bin
 1129d3b469daa31493635f36351b4f2cc10e6044c2fbf50654b17bb401476cd1  CVFi-RE-linksys-ea8300-23.05.5-0.5.1d-unreleased.bin
 e0316dc84e72eb71a09aa5e41699639113849fa57a6ba9ec353889558ed227c4  CVFi-RE-linksys-ea8300-23.05.5-preview-0.5.1.bin
 5f7425c379d74c4b4fffa23b5bed032462ebf28dd07f5a5cea93c7e0e2d9430e  CVFi-RE-linksys-ea8300-23.05.5-preview-0.5.13.bin
@@ -155,6 +176,7 @@ d36b0d32700e07be98cc0e94a253cdecd4678687f3132cd55e0a4b2a4094d1e3  CVFi-RE-linksy
 5de5bb51718e8d0298bb5e462a481375d1af4b41b44db76705c941029c5deb33  CVFi-RE-linksys-ea8300-24.10.3-preview-0.5.17.bin
 fdda6a5a387b5286bff48ca9af8798b1ef983a7cf5dfe47a02fc0deab50cdcae  CVFi-RE-linksys-ea8300-24.10.3-preview-0.5.18.bin
 c9c5946e06eebe906da5d4b1c509b78f37f95f94352226c01c2112be99d5905d  CVFi-RE-linksys-ea8300-24.10.3-preview-0.5.19.bin
+9c90210733bb02067f84501937a2b0043ea01d5cca3be61bd986ffe5987afba2  CVFi-RE-linksys-ea8300-24.10.3-preview-0.5.195.bin
 466f15bf561e8e4ca5286857b6704f828f30ff5fe1a3cf1e85a7bb9ce9dce59f  CVFi-RE-linksys-ea8300-24.10.3-preview-0.5.20.bin
 98b2854ba97b911f7fda5d7c1957dbfae379ceca7535e41b06003a88b1783ec4  CVFi-RE-linksys-ea8300-24.10.3-stable-0.5.0.bin
 93eeef53e80b16192899237ccac326ef48cc8af6deaaa9f0144b531db66e4e32  CVFi-RE-linksys-wrt1900acs-24.10.3-0.5.1d-unreleased.bin
@@ -166,6 +188,7 @@ decda44eadec690a399c936b75d372b9aadd2d0032105437a2eb3d11f2931b0e  CVFi-RE-linksy
 30ab0c648f47c91d7ace8b8ae4c154ef895de8030d3c97f06fe9734d56e6821c  CVFi-RE-linksys-wrt1900acs-24.10.3-preview-0.5.17.bin
 899d431ef6b00eab4cf1d4a26013eddec5b2e24317a066d5bbcf07b90dfd197e  CVFi-RE-linksys-wrt1900acs-24.10.3-preview-0.5.18.bin
 1eeac5351bf75afecb8253e7c50a445b4d393e2035f868a22d3755ea4c54cb41  CVFi-RE-linksys-wrt1900acs-24.10.3-preview-0.5.19.bin
+7745c4ce73b9a230b0d9d36ea584a61507d68c9b515e1fd2723238f49054889e  CVFi-RE-linksys-wrt1900acs-24.10.3-preview-0.5.195.bin
 e19948179a4a3afad5545ecbca102784c515080462cca04282dd12da005d08d9  CVFi-RE-linksys-wrt1900acs-24.10.3-preview-0.5.20.bin
 71f8c91a6d37b5d06e9b1f71912af280d3b0c001fda561e2e5c6f182475e3b55  CVFi-RE-linksys-wrt1900acs-24.10.3-stable-0.5.0.bin
 95f96c91c8d7fe6aab6e26a1660787459e7b7b5cc8582c3b72c1604971cae1ae  CVFi-RE-mercusys-mr70x-v1-25.12.5-0.5.1d-unreleased.bin
@@ -177,13 +200,17 @@ dff280ceac07303dd8f58e7bb45664e929b8f8314555e7c6881e094aa4f26e6d  CVFi-RE-mercus
 cf9f7ffd68592f3882f407752b246679172d502deb15cbb32ef7a216c4f11021  CVFi-RE-mercusys-mr70x-v1-25.12.5-preview-0.5.17.bin
 b1ec6ef882e482fae86aa72e5836c297bc41a411928474211b40a97586829472  CVFi-RE-mercusys-mr70x-v1-25.12.5-preview-0.5.18.bin
 5bd4472b3d370fd31019193823c10e211dd795c9931bad1acc2830f762ef71e8  CVFi-RE-mercusys-mr70x-v1-25.12.5-preview-0.5.19.bin
+05bfad07011d4a37849eefb7e8efaab41e470a3cd419b08d074c925fd989e245  CVFi-RE-mercusys-mr70x-v1-25.12.5-preview-0.5.195.bin
 7b5289ad552b7e4a0215493341da04933ea5f8e05b918b357083a193436a0169  CVFi-RE-mercusys-mr70x-v1-25.12.5-preview-0.5.20.bin
 14e059920286ceea5a6ff29c5b00d1c7fb61bd5943a91846a8e1307c32583962  CVFi-RE-mercusys-mr70x-v1-25.12.5-stable-0.5.0.bin
 85785969d49e2409737e326cbda4f24325dd2e0365c95bbf0c084e68dc6f703e  CVFi-RE-netis-nx31-25.12.5-preview-0.5.18.bin
 cc13d4c5756c787d405aa9cd8e13e65e961043189b76e3481c619078621a02b7  CVFi-RE-netis-nx31-25.12.5-preview-0.5.19.bin
+11accbb1134e5977019ab035eb2474a2a9e89c64867a64c2b47039e7922339f0  CVFi-RE-netis-nx31-25.12.5-preview-0.5.195.bin
 cbeeedae58a1dade6db8e41b411cbe6c4ea1557b6bff736327a00d4fd26bc035  CVFi-RE-netis-nx31-25.12.5-preview-0.5.20.bin
+44666b98aeaa0ce00d1eafc92a2188432c45899cd496be18d55f85569d685040  CVFi-RE-netis-nx32u-25.12.6-0.5.195.bin
 ae5bded7ae288b82cbf5e1e7c4b6d9ab393904fe48be30ba53b97a6c4f850a13  CVFi-RE-netis-nx32u-25.12.6-preview-0.5.18.bin
 416558a8f5ef6fc6d4e828231fc2fff8b45e51e7c8bdced1a74adfb1a590baf0  CVFi-RE-netis-nx32u-25.12.6-preview-0.5.19.bin
+ee125af2c9f87288e2679ad99deff51d9c4db64086c93eac60c38b826c57ba89  CVFi-RE-netis-nx32u-25.12.6-preview-0.5.195.bin
 e3549baa828b70e26bc7971017038c8ca1186c68be50d1acb0dfe313d4a59d67  CVFi-RE-netis-nx32u-25.12.6-preview-0.5.20.bin
 8221aab86fd6c0dcce7f09112a8f1e1479c9a58ad115395f779570447f381e99  CVFi-RE-newifi-d2-24.10.3-0.5.1d-unreleased.bin
 a6c676bfff0607432bbb51dd1fcc8cd01ed92f794a229c204e298073b8bf1d64  CVFi-RE-newifi-d2-24.10.3-preview-0.5.1.bin
@@ -194,6 +221,7 @@ df2247205869e415687647d091b417c8841ad7564bd0d978c3c48227eb58e63c  CVFi-RE-newifi
 eee6370b3c8788eb338ccc1bbee3858408359072d16f31e6787b393c64bed91b  CVFi-RE-newifi-d2-24.10.3-preview-0.5.17.bin
 b693a08182ae62f71b94577faf928a4aa76fbc962d1916efa8ffafd66fe455fa  CVFi-RE-newifi-d2-24.10.3-preview-0.5.18.bin
 33e781bc56e58a98b95fa24f7f0d5af29e82b38f37bd72ba3ed22fdb570f86a6  CVFi-RE-newifi-d2-24.10.3-preview-0.5.19.bin
+09c72b3c585cbc14f04d94243ee1fa7f433b0686196fe4e7a18c46c4b35c3c0e  CVFi-RE-newifi-d2-24.10.3-preview-0.5.195.bin
 c9fb4f0a6b1c40ce9b32546e2471d655e1f6d7246347908749fd5d33b2b428e8  CVFi-RE-newifi-d2-24.10.3-preview-0.5.20.bin
 902b5d81a5ba370128acef9a4be6cf6d50ea02d0c1d6939c4b3ba120acbd7d5f  CVFi-RE-newifi-d2-24.10.3-stable-0.5.0.bin
 04d44a71d931c0c37c40191ac18994b684a38fbcdff0853e86e7e50237adce45  CVFi-RE-ruijie-rg-ew1200g-pro-v1.1-24.10.3-0.5.1d-unreleased.bin
@@ -205,12 +233,14 @@ c013f29c435864d1e4ac0f78dd9b9a7cc3ed01985b21b3adaf7a8ec25de6fde7  CVFi-RE-ruijie
 45eedd19aa3f01f8ac667cd80956fc059fd085b778866c050930e82ce15eaf23  CVFi-RE-ruijie-rg-ew1200g-pro-v1.1-24.10.3-preview-0.5.17.bin
 6ced486230305b7b3a58b412669b18e3e1fc7daf861bd2492ef8d1783376aa3b  CVFi-RE-ruijie-rg-ew1200g-pro-v1.1-24.10.3-preview-0.5.18.bin
 41568556b698c8cabdd73934b49eedf52c8ecbe2b42e4f084ee44fa02adebb4a  CVFi-RE-ruijie-rg-ew1200g-pro-v1.1-24.10.3-preview-0.5.19.bin
+f1baa38ae2e314a16691cdca9dde15180eafdb2e8eb1403c03dc21a428a3b739  CVFi-RE-ruijie-rg-ew1200g-pro-v1.1-24.10.3-preview-0.5.195.bin
 2bda3d338fe18e4acfa5d44d6c209f33bfcb1364359b92f400ef6695b945c210  CVFi-RE-ruijie-rg-ew1200g-pro-v1.1-24.10.3-preview-0.5.20.bin
 bd3fbd2e2c0014cce31e1f95484eaa5f5d2f59bc324a78e45e20121502a3ddb8  CVFi-RE-ruijie-rg-ew1200g-pro-v1.1-24.10.3-stable-0.5.0.bin
 c88d7dbff5f1d65e61e2f694825aef1f098f3651a490e43e49697e89187a6f6e  CVFi-RE-ruijie-rg-ew1300g-v1-25.12.5-preview-0.5.16.bin
 aab5d4a85854816927c0c17b5a55963b34ecc07db61f55585698aea316fc4589  CVFi-RE-ruijie-rg-ew1300g-v1-25.12.5-preview-0.5.17.bin
 d05d28548a16e0907082b75782246e7637a5a190952585b29817cdb66d887dc5  CVFi-RE-ruijie-rg-ew1300g-v1-25.12.5-preview-0.5.18.bin
 b579292ac7747cb70c9b887a9c53842ee45073a73e70053aa22c32b4ae473e4a  CVFi-RE-ruijie-rg-ew1300g-v1-25.12.5-preview-0.5.19.bin
+114dfd8822ea7dde922a3ceda8ed2e9dfe68b1653e13f4a4e4a9e7b00a104cb1  CVFi-RE-ruijie-rg-ew1300g-v1-25.12.5-preview-0.5.195.bin
 cd894d2d1cfddb96a1107d18f08d6da82075afcebf7ebb37915f762af3435f7b  CVFi-RE-ruijie-rg-ew1300g-v1-25.12.5-preview-0.5.20.bin
 6f82e6f8090d289400a2da1f39fd1f1c150d459d4e1680a882fe43be4d71063d  CVFi-RE-ruijie-rg-ew3200gx-pro-24.10.5-0.5.1d-unreleased.bin
 33f9d83525d2405963244d0a6e5015e8e5297753fea6acb8772f6f599ae3a048  CVFi-RE-ruijie-rg-ew3200gx-pro-24.10.5-preview-0.5.1.bin
@@ -221,6 +251,7 @@ e30c8ce82537afb63cf0137ae3b7adf2a6f67ce193b4e5c47a4b89531d42325f  CVFi-RE-ruijie
 bbae08d1677e2e92f3b37e88505cfd02eba307a3e3932f16c5158cdc29293196  CVFi-RE-ruijie-rg-ew3200gx-pro-24.10.5-preview-0.5.17.bin
 761c269f2acb617bf195096ece91d6c3690b651e3f9f7914d50a7b278f18ef93  CVFi-RE-ruijie-rg-ew3200gx-pro-24.10.5-preview-0.5.18.bin
 6c39d383b0d69cbbda0140c147e64298b6a2be978a651e637202f416cd872216  CVFi-RE-ruijie-rg-ew3200gx-pro-24.10.5-preview-0.5.19.bin
+6a7475fb27e1738f5ba5ccc376030b5e8a67378d71b76039a6302687546fe797  CVFi-RE-ruijie-rg-ew3200gx-pro-24.10.5-preview-0.5.195.bin
 d14634c71f0476beb8c89df06531e2912d5001814f5b41a616c614d483a44132  CVFi-RE-ruijie-rg-ew3200gx-pro-24.10.5-preview-0.5.20.bin
 3c0da4d801f429d7e35ff0a50344eee0a695fb2349e9d630d05ecabdcc56266d  CVFi-RE-ruijie-rg-ew3200gx-pro-24.10.5-stable-0.5.0.bin
 e58663a4495a17bdc10a8e8a0a9fc51e2c7a1f5b2c98adb7b9bbb64195a00f5a  CVFi-RE-zbt-wg3526-16m-24.10.3-0.5.1d-unreleased.bin
@@ -232,6 +263,7 @@ b388d82c1cc15ad843e316f19d98925553315b4e6d1b03821dc1a5c79097e1b5  CVFi-RE-zbt-wg
 22fda1f2f94bb5719017ae392c0c7ea6166f133766f3d54c6a0211abd24da119  CVFi-RE-zbt-wg3526-16m-24.10.3-preview-0.5.17.bin
 8179a5de4bd4ca37af55a3178ef7583f6f6eed75e0c4deffbed45613af6a6408  CVFi-RE-zbt-wg3526-16m-24.10.3-preview-0.5.18.bin
 70e0c97fec7481bf12478f9e9060f10ead1cbfb2e704c6c9404d884ab5053ab9  CVFi-RE-zbt-wg3526-16m-24.10.3-preview-0.5.19.bin
+ac7db5c846e557d55901e12dcf69704d451c127f5e3482b220e9a8eb20822c5e  CVFi-RE-zbt-wg3526-16m-24.10.3-preview-0.5.195.bin
 91b19d209a30d27c90b7d3182b698aa2c172b5ba8c681bf5907f472a1b496034  CVFi-RE-zbt-wg3526-16m-24.10.3-preview-0.5.20.bin
 a5723c5f1ce260cfb79f5a52c390adcdf5383086ab04ffbaf946bc233051c11e  CVFi-RE-zbt-wg3526-16m-24.10.3-stable-0.5.0.bin
 5ba35619e6a1ee8662476fba7abbb9761bb6672975d386642c6416ea2857202c  JuanFi-RE-airpho-ar-w410-24.10.3-beta-0.4.61.bin

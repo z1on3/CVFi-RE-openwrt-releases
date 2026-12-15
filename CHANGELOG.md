@@ -3,6 +3,26 @@
 All notable changes to the CVFi‑RE flashable releases are documented here.
 Entries from before the rename keep the name they were published under.
 
+## preview 0.5.195 — 2026-12-15
+
+**Preview build.** An early look at the next release, published for testing. Flash
+it on a device you can recover, and expect rough edges.
+
+**New supported devices: EDUP RT2980 (64 MB and 112 MB) and Comfast CF-WR631AX.**
+Both can now be flashed and receive in-product updates. The Netis NX32U, which
+quietly joined the lineup in the last preview, is also fully supported now.
+
+**Custom themes.** Browse and apply portal themes from the admin console, with a
+live preview and a choice of light, dark, or your device's appearance.
+
+**USB coin acceptor.** A coin slot wired through a USB-TTL adapter can now feed
+coins straight into the portal.
+
+**More reliable updates.** Downloads take a faster route on networks that cannot
+reach GitHub directly, and brief hiccups no longer abort an install.
+
+**Bug fixes and stability improvements.**
+
 ## preview 0.5.19 — 2026-12-11
 
 **Preview build.** An early look at the next release, published for testing. Flash
