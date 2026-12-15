@@ -90,8 +90,11 @@ const DEVICES = {
   'linksys-ea8300':             { name: 'Linksys EA8300',             image: '' },
   'linksys-wrt1900acs':         { name: 'Linksys WRT1900ACS',         image: '' },
   'mercusys-mr70x-v1':          { name: 'Mercusys MR70X v1',          image: 'https://static.mercusys.com/product-image/01_large20201223072930.jpg' },
-  'netis-nx31':                 { name: 'Netis NX31',                 image: 'https://www.netis-systems.com/uploads/image/20240518/af456b9531ea05bd5b0bb1c0c68450c6.jpg', recommended: true },
-  'netis-nx32u':                { name: 'Netis NX32U',                image: 'https://www.netisru.com/uploads/image/20240518/3843e1823b2b9f13e9ca72cc99728e43.jpg', recommended: true },
+  // `recommended` = featured on the download site (leads the list, hero card).
+  // `flasher` = board is supported by the CVFi-RE Firmware Flasher exe (adds a
+  // "Download Flasher" button to its device card on the download site).
+  'netis-nx31':                 { name: 'Netis NX31',                 image: 'https://www.netis-systems.com/uploads/image/20240518/af456b9531ea05bd5b0bb1c0c68450c6.jpg', recommended: true, flasher: true },
+  'netis-nx32u':                { name: 'Netis NX32U',                image: 'https://www.netisru.com/uploads/image/20240518/3843e1823b2b9f13e9ca72cc99728e43.jpg', recommended: true, flasher: true },
   'newifi-d2':                  { name: 'Newifi D2',                  image: '' },
   'ruijie-rg-ew1200g-pro-v1.1': { name: 'Ruijie RG-EW1200G PRO v1.1', image: 'https://eo-sgp-cos.ruijie.com/background/other/2023-10-27/7b9d778c2293490a993760bc68f52396.png' },
   'ruijie-rg-ew1300g-v1':       { name: 'Ruijie RG-EW1300G v1',       image: '' },
@@ -194,7 +197,7 @@ for (const rel of releases) {
     const sha256 = sums[name];
     if (!sha256) { continue; }           // no checksum -> unsafe to offer
     const meta = DEVICES[board] || { name: board, image: '', note: '' };
-    assets.push({ board, name: meta.name, openwrt, file: name, sha256, image: meta.image || '', note: meta.note || '', ...(meta.recommended ? { recommended: true } : {}) });
+    assets.push({ board, name: meta.name, openwrt, file: name, sha256, image: meta.image || '', note: meta.note || '', ...(meta.recommended ? { recommended: true } : {}), ...(meta.flasher ? { flasher: true } : {}) });
   }
   // Appliance whole-disk images (.img.gz), same asset shape so the site renders them
   // uniformly. Checksums come from SHA256SUMS-appliance.txt (fall back to the main
@@ -215,7 +218,7 @@ for (const rel of releases) {
     if (board === 'x86-64') {
       displayName = /-efi\.img\.gz$/.test(name) ? `${meta.name} (EFI)` : `${meta.name} (BIOS)`;
     }
-    assets.push({ board, name: displayName, openwrt, file: name, sha256, image: meta.image || '', note: meta.note || '', ...(meta.recommended ? { recommended: true } : {}) });
+    assets.push({ board, name: displayName, openwrt, file: name, sha256, image: meta.image || '', note: meta.note || '', ...(meta.recommended ? { recommended: true } : {}), ...(meta.flasher ? { flasher: true } : {}) });
   }
   // Featured boards lead each release's asset list (stable partition: featured
   // boards in FEATURED_BOARDS order first, everything else keeps its original

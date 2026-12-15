@@ -17,7 +17,8 @@
           "sha256": "ee125af2c9f87288e2679ad99deff51d9c4db64086c93eac60c38b826c57ba89",
           "image": "https://www.netisru.com/uploads/image/20240518/3843e1823b2b9f13e9ca72cc99728e43.jpg",
           "note": "",
-          "recommended": true
+          "recommended": true,
+          "flasher": true
         },
         {
           "board": "netis-nx31",
@@ -27,7 +28,8 @@
           "sha256": "11accbb1134e5977019ab035eb2474a2a9e89c64867a64c2b47039e7922339f0",
           "image": "https://www.netis-systems.com/uploads/image/20240518/af456b9531ea05bd5b0bb1c0c68450c6.jpg",
           "note": "",
-          "recommended": true
+          "recommended": true,
+          "flasher": true
         },
         {
           "board": "airpho-ar-w410",
@@ -351,7 +353,8 @@
           "sha256": "416558a8f5ef6fc6d4e828231fc2fff8b45e51e7c8bdced1a74adfb1a590baf0",
           "image": "https://www.netisru.com/uploads/image/20240518/3843e1823b2b9f13e9ca72cc99728e43.jpg",
           "note": "",
-          "recommended": true
+          "recommended": true,
+          "flasher": true
         },
         {
           "board": "netis-nx31",
@@ -361,7 +364,8 @@
           "sha256": "cc13d4c5756c787d405aa9cd8e13e65e961043189b76e3481c619078621a02b7",
           "image": "https://www.netis-systems.com/uploads/image/20240518/af456b9531ea05bd5b0bb1c0c68450c6.jpg",
           "note": "",
-          "recommended": true
+          "recommended": true,
+          "flasher": true
         },
         {
           "board": "airpho-ar-w410",
@@ -658,7 +662,8 @@
           "sha256": "ae5bded7ae288b82cbf5e1e7c4b6d9ab393904fe48be30ba53b97a6c4f850a13",
           "image": "https://www.netisru.com/uploads/image/20240518/3843e1823b2b9f13e9ca72cc99728e43.jpg",
           "note": "",
-          "recommended": true
+          "recommended": true,
+          "flasher": true
         },
         {
           "board": "netis-nx31",
@@ -668,7 +673,8 @@
           "sha256": "85785969d49e2409737e326cbda4f24325dd2e0365c95bbf0c084e68dc6f703e",
           "image": "https://www.netis-systems.com/uploads/image/20240518/af456b9531ea05bd5b0bb1c0c68450c6.jpg",
           "note": "",
-          "recommended": true
+          "recommended": true,
+          "flasher": true
         },
         {
           "board": "airpho-ar-w410",
